@@ -6,52 +6,30 @@
     "Humanoid & Legged Robot": 24,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 88,
-    "Physical AI Infrastructure": 935,
+    "Physical AI Infrastructure": 937,
     "Robot Operating Systems & Middleware": 156,
     "Service & Companion Robot": 53
   },
   "exploitation": {
-    "Unknown": 433,
+    "Unknown": 435,
     "active": 1,
     "none": 696,
     "poc": 165
   },
-  "generated_at": "2026-11-29T12:02:35Z",
+  "generated_at": "2026-11-30T12:02:36Z",
   "latest_changes": {
-    "added": 24,
+    "added": 2,
     "cves": {
       "added": [
-        "CVE-2023-50257",
-        "CVE-2023-50716",
-        "CVE-2023-52427",
-        "CVE-2024-0257",
-        "CVE-2024-0815",
-        "CVE-2024-0818",
-        "CVE-2024-0917",
-        "CVE-2024-22519",
-        "CVE-2024-22520",
-        "CVE-2024-24254",
-        "CVE-2024-24255",
-        "CVE-2024-25196",
-        "CVE-2024-25197",
-        "CVE-2024-25198",
-        "CVE-2024-25199",
-        "CVE-2024-26369",
-        "CVE-2024-28231",
-        "CVE-2024-30799",
-        "CVE-2024-30800",
-        "CVE-2024-31580",
-        "CVE-2024-31583",
-        "CVE-2024-31584",
-        "CVE-2024-32878",
-        "CVE-2024-33903"
+        "CVE-2026-138092",
+        "CVE-2026-138094"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
@@ -59,7 +37,7 @@
   },
   "patch_available": {
     "No": 272,
-    "Yes": 1023
+    "Yes": 1025
   },
   "primary_domains": {
     "Autonomous Vehicle AI": 3,
@@ -68,7 +46,7 @@
     "Humanoid & Legged Robot": 21,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 72,
-    "Physical AI Infrastructure": 935,
+    "Physical AI Infrastructure": 937,
     "Robot Operating Systems & Middleware": 119,
     "Service & Companion Robot": 50
   },
@@ -105,32 +83,32 @@
     "2026-08": 48,
     "2026-09": 156,
     "2026-10": 52,
-    "2026-11": 48
+    "2026-11": 50
   },
   "published_year": {
     "2024": 119,
     "2025": 166,
-    "2026": 1010
+    "2026": 1012
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 93,
-    "LOW": 781,
+    "LOW": 783,
     "MEDIUM": 414
   },
   "severity": {
     "CRITICAL": 146,
     "HIGH": 604,
     "LOW": 113,
-    "MEDIUM": 431,
+    "MEDIUM": 433,
     "UNKNOWN": 1
   },
   "surfaces": {
     "AI Model Layer": 53,
     "Perception Layer": 2,
     "Physical Layer": 15,
-    "Software & Cloud": 1289,
+    "Software & Cloud": 1291,
     "Wireless Layer": 72
   },
-  "total": 1295
+  "total": 1297
 }

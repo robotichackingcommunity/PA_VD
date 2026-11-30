@@ -1,5 +1,73 @@
 [
   {
+    "cve_id": "CVE-2026-138094",
+    "cvss_version": "4.0",
+    "cwe": "CWE-197",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00162,
+    "epss_percentile": 0.03054,
+    "file_name": "CVE-2026-138094.pavd.json",
+    "last_modified": "2026-11-28",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2026-11-28",
+    "safety_impact": "LOW",
+    "score": 4.8,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "ggml-org llama.cpp ggml ggml.c ggml_acc_impl numeric truncation error",
+    "vendors": [
+      "ggml (llama.cpp)"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-197: Numeric Truncation Error",
+      "CWE-189: Numeric Errors"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-138092",
+    "cvss_version": "4.0",
+    "cwe": "CWE-190",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00162,
+    "epss_percentile": 0.03054,
+    "file_name": "CVE-2026-138092.pavd.json",
+    "last_modified": "2026-11-28",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2026-11-28",
+    "safety_impact": "LOW",
+    "score": 4.8,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "ggml-org llama.cpp Ggml Tensor Library Roll Operation ggml.c ggml_roll integer overflow",
+    "vendors": [
+      "ggml (llama.cpp)"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-190: Integer Overflow or Wraparound",
+      "CWE-189: Numeric Errors"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-137567",
     "cvss_version": "4.0",
     "cwe": "CWE-787",
