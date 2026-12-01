@@ -45244,6 +45244,186 @@
   },
   {
     "automatable": "no",
+    "cve_id": "CVE-2024-23605",
+    "cvss_version": "3.1",
+    "cwe": "CWE-190",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.01232,
+    "epss_percentile": 0.6897,
+    "file_name": "CVE-2024-23605.pavd.json",
+    "last_modified": "2025-11-04",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2024-02-26",
+    "safety_impact": "MEDIUM",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2024-23605",
+    "vendors": [
+      "llama.cpp"
+    ],
+    "vuln_status": "Analyzed",
+    "vulnerability_class": [
+      "CWE-190: Integer Overflow or Wraparound"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2024-23496",
+    "cvss_version": "3.1",
+    "cwe": "CWE-190",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.01232,
+    "epss_percentile": 0.6897,
+    "file_name": "CVE-2024-23496.pavd.json",
+    "last_modified": "2025-11-04",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2024-02-26",
+    "safety_impact": "MEDIUM",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2024-23496",
+    "vendors": [
+      "llama.cpp"
+    ],
+    "vuln_status": "Analyzed",
+    "vulnerability_class": [
+      "CWE-190: Integer Overflow or Wraparound"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2024-21836",
+    "cvss_version": "3.1",
+    "cwe": "CWE-190",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.01232,
+    "epss_percentile": 0.68971,
+    "file_name": "CVE-2024-21836.pavd.json",
+    "last_modified": "2025-11-04",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2024-02-26",
+    "safety_impact": "MEDIUM",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2024-21836",
+    "vendors": [
+      "llama.cpp"
+    ],
+    "vuln_status": "Analyzed",
+    "vulnerability_class": [
+      "CWE-190: Integer Overflow or Wraparound"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2024-21825",
+    "cvss_version": "3.1",
+    "cwe": "CWE-190",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.01232,
+    "epss_percentile": 0.68971,
+    "file_name": "CVE-2024-21825.pavd.json",
+    "last_modified": "2025-11-04",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2024-02-26",
+    "safety_impact": "LOW",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2024-21825",
+    "vendors": [
+      "llama.cpp"
+    ],
+    "vuln_status": "Analyzed",
+    "vulnerability_class": [
+      "CWE-190: Integer Overflow or Wraparound"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2024-21802",
+    "cvss_version": "3.1",
+    "cwe": "CWE-122",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.01256,
+    "epss_percentile": 0.69577,
+    "file_name": "CVE-2024-21802.pavd.json",
+    "last_modified": "2025-11-04",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2024-02-26",
+    "safety_impact": "MEDIUM",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2024-21802",
+    "vendors": [
+      "llama.cpp"
+    ],
+    "vuln_status": "Analyzed",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
     "cve_id": "CVE-2024-25199",
     "cvss_version": "3.1",
     "cwe": "CWE-416",
@@ -45586,6 +45766,184 @@
     "vuln_status": "Modified",
     "vulnerability_class": [
       "CWE-290: Authentication Bypass by Spoofing"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2024-0521",
+    "cvss_version": "3.1",
+    "cwe": "CWE-94",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00537,
+    "epss_percentile": 0.38771,
+    "file_name": "CVE-2024-0521.pavd.json",
+    "last_modified": "2025-05-30",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "paddlepaddle/paddle"
+    ],
+    "published": "2024-01-20",
+    "safety_impact": "LOW",
+    "score": 7.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "Code Injection in paddlepaddle/paddle",
+    "vendors": [
+      "paddlepaddle"
+    ],
+    "vuln_status": "Modified",
+    "vulnerability_class": [
+      "CWE-94: Improper Control of Generation of Code"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2023-31036",
+    "cvss_version": "3.1",
+    "cwe": "CWE-23",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.01383,
+    "epss_percentile": 0.72383,
+    "file_name": "CVE-2023-31036.pavd.json",
+    "last_modified": "2025-06-17",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Triton Inference Server"
+    ],
+    "published": "2024-01-12",
+    "safety_impact": "MEDIUM",
+    "score": 8.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Modified",
+    "vulnerability_class": [
+      "CWE-23: Relative Path Traversal"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2023-50121",
+    "cvss_version": "3.1",
+    "cwe": "CWE-400",
+    "domains": [
+      "Drone & Aerial Robotics"
+    ],
+    "epss": 0.00403,
+    "epss_percentile": 0.26119,
+    "file_name": "CVE-2023-50121.pavd.json",
+    "last_modified": "2025-04-17",
+    "patch_available": false,
+    "primary_domain": "Drone & Aerial Robotics",
+    "products": [],
+    "published": "2024-01-06",
+    "safety_impact": "HIGH",
+    "score": 5.7,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "CVE-2023-50121",
+    "vendors": [
+      "Unknown"
+    ],
+    "vuln_status": "Modified",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2023-52308",
+    "cvss_version": "3.1",
+    "cwe": "CWE-369",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00711,
+    "epss_percentile": 0.49327,
+    "file_name": "CVE-2023-52308.pavd.json",
+    "last_modified": "2025-05-09",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "PaddlePaddle"
+    ],
+    "published": "2024-01-03",
+    "safety_impact": "LOW",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "FPE in paddle.amin",
+    "vendors": [
+      "PaddlePaddle"
+    ],
+    "vuln_status": "Modified",
+    "vulnerability_class": [
+      "CWE-369: Divide By Zero"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2023-38675",
+    "cvss_version": "3.1",
+    "cwe": "CWE-369",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00711,
+    "epss_percentile": 0.49327,
+    "file_name": "CVE-2023-38675.pavd.json",
+    "last_modified": "2025-05-21",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "PaddlePaddle"
+    ],
+    "published": "2024-01-03",
+    "safety_impact": "LOW",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "FPE in paddle.linalg.matrix_rank",
+    "vendors": [
+      "PaddlePaddle"
+    ],
+    "vuln_status": "Modified",
+    "vulnerability_class": [
+      "CWE-369: Divide By Zero"
     ],
     "vulnerability_class_source": "cve"
   }
