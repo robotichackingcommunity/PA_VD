@@ -6,45 +6,36 @@
     "Humanoid & Legged Robot": 24,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 88,
-    "Physical AI Infrastructure": 946,
+    "Physical AI Infrastructure": 947,
     "Robot Operating Systems & Middleware": 156,
     "Service & Companion Robot": 53
   },
   "exploitation": {
     "Unknown": 435,
     "active": 1,
-    "none": 701,
+    "none": 702,
     "poc": 170
   },
-  "generated_at": "2026-12-01T12:02:37Z",
+  "generated_at": "2026-12-02T12:02:37Z",
   "latest_changes": {
-    "added": 10,
+    "added": 1,
     "cves": {
       "added": [
-        "CVE-2023-31036",
-        "CVE-2023-38675",
-        "CVE-2023-50121",
-        "CVE-2023-52308",
-        "CVE-2024-0521",
-        "CVE-2024-21802",
-        "CVE-2024-21825",
-        "CVE-2024-21836",
-        "CVE-2024-23496",
-        "CVE-2024-23605"
+        "CVE-2024-0959"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
     "surfaces_changed": 0
   },
   "patch_available": {
-    "No": 279,
+    "No": 280,
     "Yes": 1028
   },
   "primary_domains": {
@@ -54,12 +45,12 @@
     "Humanoid & Legged Robot": 21,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 72,
-    "Physical AI Infrastructure": 946,
+    "Physical AI Infrastructure": 947,
     "Robot Operating Systems & Middleware": 119,
     "Service & Companion Robot": 50
   },
   "published_month": {
-    "2024-01": 5,
+    "2024-01": 6,
     "2024-02": 15,
     "2024-03": 6,
     "2024-04": 23,
@@ -95,18 +86,18 @@
     "2026-11": 50
   },
   "published_year": {
-    "2024": 129,
+    "2024": 130,
     "2025": 166,
     "2026": 1012
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 94,
-    "LOW": 787,
+    "LOW": 788,
     "MEDIUM": 419
   },
   "severity": {
-    "CRITICAL": 151,
+    "CRITICAL": 152,
     "HIGH": 608,
     "LOW": 113,
     "MEDIUM": 434,
@@ -116,8 +107,8 @@
     "AI Model Layer": 53,
     "Perception Layer": 2,
     "Physical Layer": 15,
-    "Software & Cloud": 1301,
+    "Software & Cloud": 1302,
     "Wireless Layer": 72
   },
-  "total": 1307
+  "total": 1308
 }

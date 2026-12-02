@@ -45771,6 +45771,42 @@
   },
   {
     "automatable": "no",
+    "cve_id": "CVE-2024-0959",
+    "cvss_version": "3.1",
+    "cwe": "CWE-502",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.01117,
+    "epss_percentile": 0.65794,
+    "file_name": "CVE-2024-0959.pavd.json",
+    "last_modified": "2024-11-13",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "GibsonEnv"
+    ],
+    "published": "2024-01-27",
+    "safety_impact": "LOW",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "StanfordVL GibsonEnv pposgd_fuse.py cloudpickle.load deserialization",
+    "vendors": [
+      "StanfordVL"
+    ],
+    "vuln_status": "Modified",
+    "vulnerability_class": [
+      "CWE-502: Deserialization of Untrusted Data"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
     "cve_id": "CVE-2024-0521",
     "cvss_version": "3.1",
     "cwe": "CWE-94",
