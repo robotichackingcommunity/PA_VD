@@ -1,5 +1,39 @@
 [
   {
+    "automatable": "no",
+    "cve_id": "CVE-2026-145077",
+    "cvss_version": "4.0",
+    "cwe": "CWE-863",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-145077.pavd.json",
+    "last_modified": "2026-12-04",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "OpenClaw"
+    ],
+    "published": "2026-12-04",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "OpenClaw 2026.9.2 before 2026.10.33 Approval Bypass via OpenClaw Tool Delegation",
+    "vendors": [
+      "OpenClaw"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-863: Incorrect Authorization"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-138094",
     "cvss_version": "4.0",
     "cwe": "CWE-197",

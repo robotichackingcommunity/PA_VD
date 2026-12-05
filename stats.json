@@ -6,29 +6,29 @@
     "Humanoid & Legged Robot": 24,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 88,
-    "Physical AI Infrastructure": 947,
+    "Physical AI Infrastructure": 948,
     "Robot Operating Systems & Middleware": 156,
     "Service & Companion Robot": 53
   },
   "exploitation": {
     "Unknown": 435,
     "active": 1,
-    "none": 702,
+    "none": 703,
     "poc": 170
   },
-  "generated_at": "2026-12-04T12:02:43Z",
+  "generated_at": "2026-12-05T12:02:46Z",
   "latest_changes": {
     "added": 1,
     "cves": {
       "added": [
-        "CVE-2024-0959"
+        "CVE-2026-145077"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-12-02",
+    "date": "2026-12-05",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
@@ -36,7 +36,7 @@
   },
   "patch_available": {
     "No": 280,
-    "Yes": 1028
+    "Yes": 1029
   },
   "primary_domains": {
     "Autonomous Vehicle AI": 3,
@@ -45,7 +45,7 @@
     "Humanoid & Legged Robot": 21,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 72,
-    "Physical AI Infrastructure": 947,
+    "Physical AI Infrastructure": 948,
     "Robot Operating Systems & Middleware": 119,
     "Service & Companion Robot": 50
   },
@@ -83,22 +83,23 @@
     "2026-08": 48,
     "2026-09": 156,
     "2026-10": 52,
-    "2026-11": 50
+    "2026-11": 50,
+    "2026-12": 1
   },
   "published_year": {
     "2024": 130,
     "2025": 166,
-    "2026": 1012
+    "2026": 1013
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 94,
     "LOW": 788,
-    "MEDIUM": 419
+    "MEDIUM": 420
   },
   "severity": {
     "CRITICAL": 152,
-    "HIGH": 608,
+    "HIGH": 609,
     "LOW": 113,
     "MEDIUM": 434,
     "UNKNOWN": 1
@@ -107,8 +108,8 @@
     "AI Model Layer": 53,
     "Perception Layer": 2,
     "Physical Layer": 15,
-    "Software & Cloud": 1302,
+    "Software & Cloud": 1303,
     "Wireless Layer": 72
   },
-  "total": 1308
+  "total": 1309
 }
