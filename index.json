@@ -1,5 +1,652 @@
 [
   {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-63340",
+    "cvss_version": "3.1",
+    "cwe": "CWE-789",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-63340.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": false,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "eProsima Fast DDS: Remote DoS via Unchecked sampleSize in RTPS DATA_FRAG",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-789: Memory Allocation with Excessive Size Value"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-55063",
+    "cvss_version": "3.1",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-55063.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 8.2,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: `PartitionQosPolicy::push_back` calls `strlen` on raw wire buffer, causing heap-OOB read on default-config SEDP path",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-53590",
+    "cvss_version": "3.1",
+    "cwe": "CWE-770",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-53590.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast-DDS ParticipantProxyData Property-List Amplification Remote Denial-of-Service",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-770: Allocation of Resources Without Limits or Throttling"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-53589",
+    "cvss_version": "3.1",
+    "cwe": "CWE-400",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-53589.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: unbounded `LocatorList::reserve` in `RTPSEndpointQos` CDR deserializer triggers remote OOM",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption",
+      "CWE-789: Memory Allocation with Excessive Size Value"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-53588",
+    "cvss_version": "3.1",
+    "cwe": "CWE-191",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-53588.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "eProsima Fast DDS: Pre-authentication remote CPU-exhaustion DoS in Fast-DDS TCP transport — TCPHeader.length < 14 integer underflow drives an unbounded receive-thread spin",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-191: Integer Underflow (Wrap or Wraparound)",
+      "CWE-400: Uncontrolled Resource Consumption",
+      "CWE-835: Loop with Unreachable Exit Condition"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-49863",
+    "cvss_version": "3.1",
+    "cwe": "CWE-400",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-49863.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "eProsima Fast DDS: `TypeInformation` deserializer accumulates ~1.5 GB allocation from nested sequence counts on default-config SEDP path",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption",
+      "CWE-789: Memory Allocation with Excessive Size Value"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-49862",
+    "cvss_version": "3.1",
+    "cwe": "CWE-1333",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-49862.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: Remote Denial-of-Service via regex stack overflow in IPLocator::isIPv4() triggered by crafted SPDP participant discovery",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-1333: Inefficient Regular Expression Complexity"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-49861",
+    "cvss_version": "3.1",
+    "cwe": "CWE-834",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-49861.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "eProsima Fast DDS: Remote Denial-of-Service via unvalidated loop counts in QosPoliciesSerializer deserialization",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-834: Excessive Iteration"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-45098",
+    "cvss_version": "3.1",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-45098.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 8.2,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: Heap Out-of-Bounds Read in AESGCMGMAC_Transform::decode_rtps_message() via body_length accumulation overflow",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read",
+      "CWE-190: Integer Overflow or Wraparound"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-45097",
+    "cvss_version": "3.1",
+    "cwe": "CWE-789",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-45097.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: OOM via Unbounded sequence_length in DynamicType CDR Deserialization",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-789: Memory Allocation with Excessive Size Value"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-45096",
+    "cvss_version": "3.1",
+    "cwe": "CWE-476",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-45096.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 4.4,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: NULL Pointer Dereference in PermissionsParser::parse_stream() via empty root element",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-476: NULL Pointer Dereference"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-45095",
+    "cvss_version": "3.1",
+    "cwe": "CWE-478",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-45095.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 4.4,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: NULL Pointer Dereference in GovernanceParser::parse_topic_rule() via empty topic_expression element",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-478: Missing Default Case in Multiple Condition Expression"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-45094",
+    "cvss_version": "3.1",
+    "cwe": "CWE-476",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-45094.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 4.4,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: NULL Pointer Dereference in PermissionsParser::parse_validity() via empty not_after element",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-476: NULL Pointer Dereference"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-45093",
+    "cvss_version": "3.1",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-45093.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "eProsima Fast DDS: Potential out-of-bounds read in Fast-DDS RTCPMessageManager::readSerializedPayload due to size/accounting mismatch",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-45092",
+    "cvss_version": "3.1",
+    "cwe": "CWE-770",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-45092.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast-DDS SecurityManager Unbounded Participant Map Remote Denial-of-Service Vulnerability Report",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-770: Allocation of Resources Without Limits or Throttling"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-24219",
+    "cvss_version": "3.1",
+    "cwe": "CWE-94",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-24219.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Isaac Lab"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "LOW",
+    "score": 7.8,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "CVE-2026-24219",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-94: Improper Control of Generation of Code"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-147433",
+    "cvss_version": "4.0",
+    "cwe": "CWE-610",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-147433.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "clearml"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "LOW",
+    "score": 5.1,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "ClearML Python SDK before 2.4.0 SSRF and File Read via HOCON Includes",
+    "vendors": [
+      "ClearML"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-610: Externally Controlled Reference to a Resource in Another Sphere"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-146761",
+    "cvss_version": "4.0",
+    "cwe": "CWE-798",
+    "domains": [
+      "Drone & Aerial Robotics"
+    ],
+    "file_name": "CVE-2026-146761.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Drone & Aerial Robotics",
+    "products": [
+      "Aerodome mobile app"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "LOW",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "Hard-coded Mapbox secret token in the Aerodome mobile app for Android and iOS",
+    "vendors": [
+      "Flock"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-798: Use of Hard-coded Credentials"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-110349",
+    "cvss_version": "3.1",
+    "cwe": "CWE-494",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-110349.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "NemoClaw"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2026-110349",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Deferred",
+    "vulnerability_class": [
+      "CWE-494: Download of Code Without Integrity Check"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-102681",
+    "cvss_version": "3.1",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-102681.pavd.json",
+    "last_modified": "2026-12-08",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-08",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: Integer overflow in PartitionQosPolicy deserialization leads to out-of-bounds read (unauthenticated remote DoS on non-secure participants)",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read",
+      "CWE-190: Integer Overflow or Wraparound"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "automatable": "no",
     "cve_id": "CVE-2026-145077",
     "cvss_version": "4.0",
