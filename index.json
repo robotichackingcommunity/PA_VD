@@ -1,5 +1,165 @@
 [
   {
+    "cve_id": "CVE-2026-149028",
+    "cvss_version": "4.0",
+    "cwe": "CWE-1427",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-149028.pavd.json",
+    "last_modified": "2026-12-09",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Grok"
+    ],
+    "published": "2026-12-09",
+    "safety_impact": "LOW",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud",
+      "AI Model Layer"
+    ],
+    "title": "xAI Grok through 2026-08-19 Information Disclosure via Encrypted Prompt Injection",
+    "vendors": [
+      "xAI"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-1427: Improper Neutralization of Input Used for LLM Prompting"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-133719",
+    "cvss_version": "4.0",
+    "cwe": "CWE-129",
+    "domains": [
+      "Drone & Aerial Robotics"
+    ],
+    "file_name": "CVE-2026-133719.pavd.json",
+    "last_modified": "2026-12-09",
+    "patch_available": false,
+    "primary_domain": "Drone & Aerial Robotics",
+    "products": [
+      "Mini 4 Pro (wa140)"
+    ],
+    "published": "2026-12-09",
+    "safety_impact": "LOW",
+    "score": 8.4,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "DJI Mini 4 Pro: Out-of-bounds vulnerabilities in the Trusted Application (TA) that lead to code execution",
+    "vendors": [
+      "DJI"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-129: Improper Validation of Array Index",
+      "CWE-121: Stack-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-133718",
+    "cvss_version": "4.0",
+    "cwe": "CWE-367",
+    "domains": [
+      "Drone & Aerial Robotics"
+    ],
+    "file_name": "CVE-2026-133718.pavd.json",
+    "last_modified": "2026-12-09",
+    "patch_available": false,
+    "primary_domain": "Drone & Aerial Robotics",
+    "products": [
+      "Mini 4 Pro (wa140)"
+    ],
+    "published": "2026-12-09",
+    "safety_impact": "LOW",
+    "score": 5.6,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "DJI Mini 4 Pro: Time-of-check to time-of-use vulnerability in firmware decryption",
+    "vendors": [
+      "DJI"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-367: Time-of-check Time-of-use (TOCTOU) Race Condition"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-133717",
+    "cvss_version": "4.0",
+    "cwe": "CWE-250",
+    "domains": [
+      "Drone & Aerial Robotics"
+    ],
+    "file_name": "CVE-2026-133717.pavd.json",
+    "last_modified": "2026-12-09",
+    "patch_available": false,
+    "primary_domain": "Drone & Aerial Robotics",
+    "products": [
+      "Mini 4 Pro (wa140)"
+    ],
+    "published": "2026-12-09",
+    "safety_impact": "MEDIUM",
+    "score": 6.8,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "DJI Mini 4 Pro: SELinux bypass via unrestricted memory access",
+    "vendors": [
+      "DJI"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-250: Execution with Unnecessary Privileges"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-133716",
+    "cvss_version": "4.0",
+    "cwe": "CWE-78",
+    "domains": [
+      "Drone & Aerial Robotics"
+    ],
+    "file_name": "CVE-2026-133716.pavd.json",
+    "last_modified": "2026-12-09",
+    "patch_available": false,
+    "primary_domain": "Drone & Aerial Robotics",
+    "products": [
+      "Mini 4 Pro (wa140)",
+      "Mini 5 Pro (wa150)",
+      "Mavic 4 Pro (wa341)"
+    ],
+    "published": "2026-12-09",
+    "safety_impact": "MEDIUM",
+    "score": 7.0,
+    "severity": "HIGH",
+    "surfaces": [
+      "Physical Layer",
+      "Software & Cloud"
+    ],
+    "title": "DJI Mini 4 Pro: OS command injection in dji_blackbox log export leading to root shell",
+    "vendors": [
+      "DJI"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-78: Improper Neutralization of Special Elements used in an OS Command"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "automatable": "yes",
     "cve_id": "CVE-2026-63340",
     "cvss_version": "3.1",
