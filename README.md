@@ -45,7 +45,7 @@ Each record in [`CVE-json/`](./CVE-json) is a single vulnerability, structured i
 ### Current Coverage
 
 <!-- stats:start -->
-_Auto-generated on 2026-12-12, do not edit by hand._
+_Auto-generated on 2026-12-13, do not edit by hand._
 
 - **1343** vulnerability records (see [`index.json`](./index.json) for the lightweight index, [`stats.json`](./stats.json) for all counts)
 - **Severity:** HIGH (632) · MEDIUM (445) · CRITICAL (152) · LOW (113) · UNKNOWN (1)
