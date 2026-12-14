@@ -1,5 +1,37 @@
 [
   {
+    "cve_id": "CVE-2026-150756",
+    "cvss_version": "4.0",
+    "cwe": "CWE-125",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-150756.pavd.json",
+    "last_modified": "2026-12-13",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "whisper.cpp"
+    ],
+    "published": "2026-12-13",
+    "safety_impact": "LOW",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "ggml-org whisper.cpp whisper-server whisper_encode_internal out-of-bounds",
+    "vendors": [
+      "ggml-org"
+    ],
+    "vuln_status": "Deferred",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read",
+      "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "automatable": "no",
     "cve_id": "CVE-2026-131837",
     "cvss_version": "3.0",
@@ -25,7 +57,7 @@
     "technical_impact": "total",
     "title": "llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -59,7 +91,7 @@
     "technical_impact": "total",
     "title": "llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -93,7 +125,7 @@
     "technical_impact": "total",
     "title": "llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -127,7 +159,7 @@
     "technical_impact": "total",
     "title": "llama.cpp Multimodal  GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -161,7 +193,7 @@
     "technical_impact": "total",
     "title": "llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -195,7 +227,7 @@
     "technical_impact": "total",
     "title": "llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -229,7 +261,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -263,7 +295,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp  GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -297,7 +329,7 @@
     "technical_impact": "total",
     "title": "llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -994,7 +1026,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "clearml"
+      "ClearML"
     ],
     "published": "2026-12-08",
     "safety_impact": "LOW",
@@ -1171,7 +1203,7 @@
     ],
     "title": "ggml-org llama.cpp ggml ggml.c ggml_acc_impl numeric truncation error",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -1205,7 +1237,7 @@
     ],
     "title": "ggml-org llama.cpp Ggml Tensor Library Roll Operation ggml.c ggml_roll integer overflow",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -1237,7 +1269,7 @@
     ],
     "title": "llama.cpp b11450 before b12658 Out-of-Bounds Write via RPC copy_tensor",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -1302,7 +1334,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp b7118 before b12604 Integer Underflow in Grammar Parser parse_sequence",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -1814,7 +1846,7 @@
     ],
     "title": "ggml-org llama.cpp llama-server sampling.cpp common_sampler_init input validation",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -1845,7 +1877,7 @@
     ],
     "title": "Open Robotics RViz fillIndexBuffer Heap-based Buffer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -1876,7 +1908,7 @@
     ],
     "title": "Open Robotics RViz XYZPCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -1907,7 +1939,7 @@
     ],
     "title": "Open Robotics RViz AxisColorPCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -1938,7 +1970,7 @@
     ],
     "title": "Open Robotics RViz RGBF32PCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -1969,7 +2001,7 @@
     ],
     "title": "Open Robotics RViz RGB8PCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -2000,7 +2032,7 @@
     ],
     "title": "Open Robotics RViz IntensityPCTransformer PointField Out-Of-Bounds Read Denial-of-Service Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -2031,7 +2063,7 @@
     ],
     "title": "Open Robotics RViz MapDisplay OccupancyGridUpdate Out-Of-Bounds Read Denial-of-Service Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -2062,7 +2094,7 @@
     ],
     "title": "Open Robotics RViz PointCloud2Display PointField Out-of-Bounds Read Denial-of-Service Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -2093,7 +2125,7 @@
     ],
     "title": "Open Robotics ROS 2 sros2 load_policy XML External Entity Processing Information Disclosure Vulnerability",
     "vendors": [
-      "Open Robotics"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Received",
     "vulnerability_class": [
@@ -2127,7 +2159,7 @@
     "technical_impact": "total",
     "title": "llama.cpp b11003 before b12556 Heap Out-of-Bounds Write via hrm_text Model Loader",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -2305,7 +2337,7 @@
     "technical_impact": "total",
     "title": "llama.cpp MTMD Multimodal GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -2341,7 +2373,7 @@
     "technical_impact": "total",
     "title": "llama.cpp GGUF File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -2377,7 +2409,7 @@
     "technical_impact": "total",
     "title": "llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -2810,7 +2842,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp b2877 before b11935 ggml-rpc Server DoS via Oversized recv_msg Length",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -3110,7 +3142,7 @@
     ],
     "title": "llama.cpp b8841 before b11865 Stack-based Buffer Overflow via ggml-rpc RDMA rdma_recv()",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -3180,7 +3212,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp b5854 before b11275 Integer Overflow in gguf_init_from_reader",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -3213,7 +3245,7 @@
     ],
     "title": "llama.cpp b10398 before b11301 Integer Overflow in gguf_init_from_reader",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -3246,7 +3278,7 @@
     ],
     "title": "llama.cpp b5899 before b10261 Heap Out-of-Bounds Write via plamo2 Tokenizer",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -3280,7 +3312,7 @@
     ],
     "title": "llama.cpp before b5649 Heap Out-of-Bounds Read via llama_vocab::impl::print_info",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -3316,7 +3348,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp before b3701 Out-of-Bounds Read in llama_decode via Token IDs",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -3350,7 +3382,7 @@
     ],
     "title": "llama.cpp before b2731 Out-of-Bounds Read via GGUF Tensor Offsets",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -3386,7 +3418,7 @@
     "technical_impact": "partial",
     "title": "ggml-org llama.cpp Mirostat Sampler llama-sampler.cpp assertion",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -3450,7 +3482,7 @@
     ],
     "title": "ggml-org llama.cpp Pocket-TTS pockettts-gen.cpp list_pockettts_state_slots out-of-bounds write",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -3897,7 +3929,7 @@
     "technical_impact": "partial",
     "title": "ggml-org whisper.cpp Model Loader whisper_model_load out-of-bounds",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -4204,7 +4236,7 @@
     ],
     "title": "Ollama Pull API name.go IsValid server-side request forgery",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -4314,7 +4346,7 @@
     "technical_impact": "total",
     "title": "llama.cpp before b11393 Use-After-Free via common_chat_peg_mapper chat_parser",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -4600,7 +4632,7 @@
     ],
     "title": "Reachy Mini Wireless: Local Privilege Escalation via Unrestricted sudo systemctl Grant",
     "vendors": [
-      "pollen-robotics"
+      "Pollen Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -4835,7 +4867,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama"
+      "Ollama"
     ],
     "published": "2026-09-29",
     "safety_impact": "MEDIUM",
@@ -4882,7 +4914,7 @@
     ],
     "title": "Unsafe use of eval() method in ros2 topic hz tool",
     "vendors": [
-      "Open Source Robotics Foundation"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7222,7 +7254,7 @@
     "technical_impact": "total",
     "title": "Use After Free vulnerability in RTI Connext Professional (Security Plugins) allows File Manipulation.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7258,7 +7290,7 @@
     "technical_impact": "total",
     "title": "Stack-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7294,7 +7326,7 @@
     "technical_impact": "partial",
     "title": "Out-of-bounds Read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7330,7 +7362,7 @@
     "technical_impact": "total",
     "title": "Integer Overflow or Wraparound, Improper Access Control vulnerability in RTI Connext Professional (Core Libraries) allows Shared Resource Manipulation.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7367,7 +7399,7 @@
     "technical_impact": "total",
     "title": "Use of Externally-Controlled Format String vulnerability in RTI Connext Professional (Core Libraries) allows Format String Injection.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7403,7 +7435,7 @@
     "technical_impact": "partial",
     "title": "Off-by-one Error, Out-of-bounds Write vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7440,7 +7472,7 @@
     "technical_impact": "partial",
     "title": "Incorrect Calculation vulnerability in RTI Connext Professional (Core Libraries) allows Abuse Existing Functionality.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7476,7 +7508,7 @@
     "technical_impact": "partial",
     "title": "Out-of-bounds Read, Function Call With Incorrect Number of Arguments, Access of Resource Using Incompatible Type ('Type Confusion') vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7514,7 +7546,7 @@
     "technical_impact": "partial",
     "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7550,7 +7582,7 @@
     "technical_impact": "partial",
     "title": "Out-of-bounds Read, Function Call With Incorrect Number of Arguments, Access of Resource Using Incompatible Type ('Type Confusion') vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7588,7 +7620,7 @@
     "technical_impact": "partial",
     "title": "Double Free vulnerability in RTI Connext Professional (Core Libraries) allows File Manipulation.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -7657,7 +7689,7 @@
     ],
     "title": "OpenClaw Canvas Host Route server.ts createCanvasHostHandler denial of service",
     "vendors": [
-      "Unknown"
+      "OpenClaw"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -7810,7 +7842,9 @@
     "last_modified": "2026-09-11",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "RACER"
+    ],
     "published": "2026-09-11",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -7820,7 +7854,7 @@
     ],
     "title": "CVE-2026-71646",
     "vendors": [
-      "Unknown"
+      "Robotics-STAR-Lab (SYSU STAR Group)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -7842,7 +7876,9 @@
     "last_modified": "2026-09-11",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "RACER"
+    ],
     "published": "2026-09-11",
     "safety_impact": "HIGH",
     "score": 9.8,
@@ -7854,7 +7890,7 @@
     "technical_impact": "total",
     "title": "CVE-2026-71644",
     "vendors": [
-      "Unknown"
+      "Robotics-STAR-Lab (SYSU STAR Group)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -7874,7 +7910,9 @@
     "last_modified": "2026-09-11",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "EGO-Planner-v2"
+    ],
     "published": "2026-09-11",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -7884,7 +7922,7 @@
     ],
     "title": "CVE-2026-71641",
     "vendors": [
-      "Unknown"
+      "ZJU-FAST-Lab"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -7904,7 +7942,9 @@
     "last_modified": "2026-09-10",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "EGO-Planner-v2"
+    ],
     "published": "2026-09-10",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -7934,7 +7974,9 @@
     "last_modified": "2026-09-10",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "RACER"
+    ],
     "published": "2026-09-10",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -7945,7 +7987,7 @@
     ],
     "title": "CVE-2026-71645",
     "vendors": [
-      "Unknown"
+      "Robotics-STAR-Lab (SYSU STAR Group)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -7965,7 +8007,9 @@
     "last_modified": "2026-09-10",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "EGO-Planner-v2"
+    ],
     "published": "2026-09-10",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -7975,7 +8019,7 @@
     ],
     "title": "CVE-2026-71643",
     "vendors": [
-      "Unknown"
+      "ZJU-FAST-Lab"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -7995,7 +8039,9 @@
     "last_modified": "2026-09-10",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "EGO-Planner-v2"
+    ],
     "published": "2026-09-10",
     "safety_impact": "MEDIUM",
     "score": 4.0,
@@ -8005,7 +8051,7 @@
     ],
     "title": "CVE-2026-71642",
     "vendors": [
-      "Unknown"
+      "ZJU-FAST-Lab"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -8025,7 +8071,9 @@
     "last_modified": "2026-09-10",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "EGO-Planner-v2"
+    ],
     "published": "2026-09-10",
     "safety_impact": "HIGH",
     "score": 9.1,
@@ -8035,7 +8083,7 @@
     ],
     "title": "CVE-2026-71640",
     "vendors": [
-      "Unknown"
+      "ZJU-FAST-Lab"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -8055,7 +8103,9 @@
     "last_modified": "2026-09-09",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "F11 SJ-GPS-PRO firmware"
+    ],
     "published": "2026-09-09",
     "safety_impact": "HIGH",
     "score": 7.5,
@@ -8066,7 +8116,7 @@
     ],
     "title": "CVE-2026-52482",
     "vendors": [
-      "Unknown"
+      "SJRC"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -8266,7 +8316,9 @@
     "last_modified": "2026-09-08",
     "patch_available": false,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "OpenDDS"
+    ],
     "published": "2026-09-08",
     "safety_impact": "MEDIUM",
     "score": 6.6,
@@ -8276,7 +8328,7 @@
     ],
     "title": "CVE-2026-52486",
     "vendors": [
-      "Unknown"
+      "OpenDDS"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -8381,7 +8433,7 @@
     ],
     "title": "ggml-org llama.cpp RPC Server ggml-rpc.cpp deserialize_tensor assertion",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -8414,7 +8466,7 @@
     ],
     "title": "Ollama GGUF Decoder gguf.go readGGUFV1String integer overflow",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -8503,7 +8555,9 @@
     "last_modified": "2026-09-04",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "AR.Drone"
+    ],
     "published": "2026-09-04",
     "safety_impact": "HIGH",
     "score": 7.5,
@@ -8516,7 +8570,7 @@
     "technical_impact": "partial",
     "title": "CVE-2021-44320",
     "vendors": [
-      "Unknown"
+      "Parrot"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -8536,7 +8590,10 @@
     "last_modified": "2026-09-04",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "AR.Drone 1",
+      "AR.Drone 2"
+    ],
     "published": "2026-09-04",
     "safety_impact": "HIGH",
     "score": 7.5,
@@ -8546,7 +8603,7 @@
     ],
     "title": "CVE-2021-44319",
     "vendors": [
-      "Unknown"
+      "Parrot"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -9675,7 +9732,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama"
+      "Ollama"
     ],
     "published": "2026-09-03",
     "safety_impact": "LOW",
@@ -9741,7 +9798,9 @@
     "last_modified": "2026-09-01",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "llama.cpp"
+    ],
     "published": "2026-09-01",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -9751,7 +9810,7 @@
     ],
     "title": "CVE-2026-52132",
     "vendors": [
-      "Unknown"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -9771,7 +9830,9 @@
     "last_modified": "2026-09-01",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "llama.cpp"
+    ],
     "published": "2026-09-01",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -9781,7 +9842,7 @@
     ],
     "title": "CVE-2026-52131",
     "vendors": [
-      "Unknown"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -9803,7 +9864,9 @@
     "last_modified": "2026-09-01",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "llama.cpp"
+    ],
     "published": "2026-09-01",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -9815,7 +9878,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-52130",
     "vendors": [
-      "Unknown"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -9838,7 +9901,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "voltagent"
+      "VoltAgent"
     ],
     "published": "2026-08-28",
     "safety_impact": "LOW",
@@ -10008,7 +10071,7 @@
     "patch_available": true,
     "primary_domain": "Service & Companion Robot",
     "products": [
-      "reachy_mini"
+      "Reachy Mini"
     ],
     "published": "2026-08-25",
     "safety_impact": "LOW",
@@ -10019,7 +10082,7 @@
     ],
     "title": "Reachy Mini: Unrestricted Upload of File with Dangerous Type",
     "vendors": [
-      "pollen-robotics"
+      "Pollen Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10262,7 +10325,7 @@
     "technical_impact": "partial",
     "title": "ggml-org llama.cpp ggml-RPC Server ggml-rpc.cpp graph_compute null pointer dereference",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10296,7 +10359,7 @@
     ],
     "title": "ggml-org llama.cpp ggml-RPC Server ggml-rpc.cpp deserialize_tensor deserialization",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10405,7 +10468,9 @@
     "last_modified": "2026-08-18",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "F11 SJ-GPS-PRO firmware"
+    ],
     "published": "2026-08-18",
     "safety_impact": "LOW",
     "score": 6.5,
@@ -10416,7 +10481,7 @@
     ],
     "title": "CVE-2026-52480",
     "vendors": [
-      "Unknown"
+      "SJRC"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10667,7 +10732,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-66411",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10704,7 +10769,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-66410",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10742,7 +10807,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-66409",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10780,7 +10845,7 @@
     "technical_impact": "total",
     "title": "CVE-2026-66408",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10818,7 +10883,7 @@
     "technical_impact": "total",
     "title": "CVE-2026-66407",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10855,7 +10920,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-66406",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10892,7 +10957,7 @@
     "technical_impact": "total",
     "title": "CVE-2026-66405",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10931,7 +10996,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-66404",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -10969,7 +11034,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-66403",
     "vendors": [
-      "ECOVACS ROBOTICS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -11166,7 +11231,7 @@
     ],
     "title": "llama.cpp b1886–b7445 Race Condition Use-After-Free via llama-android.cpp",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11200,7 +11265,7 @@
     ],
     "title": "llama.cpp b1886–b7445 Null Pointer Dereference DoS via llama-android.cpp",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11234,7 +11299,7 @@
     ],
     "title": "llama.cpp b1886–b7445 Integer Overflow via new_1batch() in llama-android.cpp",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11268,7 +11333,7 @@
     ],
     "title": "llama.cpp b7492–b9060 Use-After-Free in Tokenization Endpoints",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11302,7 +11367,7 @@
     ],
     "title": "llama.cpp b7492–b9060 Use-After-Free RCE via llama-server",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11336,7 +11401,7 @@
     ],
     "title": "llama.cpp b5702–b7653 Out-of-Bounds Read Information Disclosure",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -11370,7 +11435,7 @@
     ],
     "title": "llama.cpp b4882–b9058 Buffer Overflow in KV Cache State Restore",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11405,7 +11470,7 @@
     ],
     "title": "llama.cpp b3978–b9058 Integer Underflow via DRY Sampler",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11439,7 +11504,7 @@
     ],
     "title": "llama.cpp b1283–b9058 Integer Overflow in llama_batch_init() Function",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11476,7 +11541,7 @@
     "technical_impact": "total",
     "title": "llama.cpp b1886–b7445 Double Free via llama-android.cpp",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -11585,7 +11650,7 @@
     "technical_impact": "partial",
     "title": "ggml-org llama.cpp Jinja Minja Template parser.cpp assertion",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -11621,7 +11686,7 @@
     "technical_impact": "partial",
     "title": "ggml-org whisper.cpp ggml.c ggml_ftype_to_ggml_type assertion",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -11657,7 +11722,7 @@
     "technical_impact": "partial",
     "title": "ggml-org whisper.cpp log_mel_spectrogram out-of-bounds",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -11694,7 +11759,7 @@
     "technical_impact": "partial",
     "title": "ggml-org llama.cpp JSON-Schema-to-GBNF Conversion json-schema-to-grammar.cpp transform allocation of resources",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -11731,7 +11796,7 @@
     "technical_impact": "partial",
     "title": "ggml-org llama.cpp json-schema-to-grammar.cpp _visit_pattern null pointer dereference",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -13206,7 +13271,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "crewAI"
+      "CrewAI"
     ],
     "published": "2026-07-13",
     "safety_impact": "LOW",
@@ -13219,7 +13284,7 @@
     "technical_impact": "partial",
     "title": "CrewAI < 1.15.1 SSRF Filter Bypass via HTTP Redirect in Scrape Tools",
     "vendors": [
-      "crewAIInc"
+      "CrewAI"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -13773,7 +13838,9 @@
     "last_modified": "2026-07-02",
     "patch_available": true,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "ArduPlane"
+    ],
     "published": "2026-07-02",
     "safety_impact": "MEDIUM",
     "score": 9.1,
@@ -13783,7 +13850,7 @@
     ],
     "title": "CVE-2026-38971",
     "vendors": [
-      "Unknown"
+      "Ardupilot"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -13806,7 +13873,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "allegroai/clearml"
+      "ClearML"
     ],
     "published": "2026-07-01",
     "safety_impact": "MEDIUM",
@@ -13840,7 +13907,9 @@
     "last_modified": "2026-07-01",
     "patch_available": false,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "gazebo_plugins (gazebo_ros_diff_drive.cpp)"
+    ],
     "published": "2026-07-01",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -13955,7 +14024,7 @@
     ],
     "title": "VoltAgent Memory REST API memory.handlers.ts handleGetMemoryConversation improper authorization",
     "vendors": [
-      "Unknown"
+      "VoltAgent"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -14025,7 +14094,7 @@
     "technical_impact": "partial",
     "title": "There exists an unauthenticated remote information disclosure vulnerability in Ollama's model quantization engine",
     "vendors": [
-      "Ollama AI"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -14063,7 +14132,7 @@
     "technical_impact": "partial",
     "title": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow') vulnerability in RTI Connext Professional (Web Integration Service) allows Filter Failure through Buffer Overflow.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -14099,7 +14168,7 @@
     "technical_impact": "partial",
     "title": "Out-of-bounds Read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -14135,7 +14204,7 @@
     "technical_impact": "total",
     "title": "Integer Underflow (Wrap or Wraparound) vulnerability in RTI Connext Micro (Core Libraries) allows Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -14171,7 +14240,7 @@
     "technical_impact": "partial",
     "title": "Out-of-bounds Read vulnerability in RTI Connext Micro (Core Libraries) allows Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -14207,7 +14276,7 @@
     "technical_impact": "total",
     "title": "Missing Authentication for Critical Function vulnerability in RTI Connext Professional (Security Plugins) allows Identity Spoofing.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -14243,7 +14312,7 @@
     "technical_impact": "partial",
     "title": "Missing Authentication for Critical Function vulnerability in RTI Connext Professional (Security Plugins) allows Fake the Source of Data.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -14279,7 +14348,7 @@
     "technical_impact": "partial",
     "title": "Out-of-bounds Write vulnerability in RTI Connext Professional (Queueing Service,Core Libraries,Persistence Service) allows Overflow Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -14315,7 +14384,7 @@
     "technical_impact": "partial",
     "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Variables and Tags.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -16652,7 +16721,7 @@
     ],
     "title": "ggml-org whisper.cpp ggml.c whisper_model_load null pointer dereference",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -16885,7 +16954,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "langchain"
+      "LangChain"
     ],
     "published": "2026-05-26",
     "safety_impact": "LOW",
@@ -16956,7 +17025,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "huggingface/transformers"
+      "Transformers"
     ],
     "published": "2026-05-24",
     "safety_impact": "MEDIUM",
@@ -17347,7 +17416,9 @@
     "last_modified": "2026-05-13",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "FMT-Firmware"
+    ],
     "published": "2026-05-13",
     "safety_impact": "MEDIUM",
     "score": 7.3,
@@ -17357,7 +17428,7 @@
     ],
     "title": "CVE-2024-55045",
     "vendors": [
-      "Unknown"
+      "Firmament-Autopilot"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -17377,7 +17448,9 @@
     "last_modified": "2026-05-13",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "Copter"
+    ],
     "published": "2026-05-13",
     "safety_impact": "MEDIUM",
     "score": 6.2,
@@ -17387,7 +17460,7 @@
     ],
     "title": "CVE-2024-51395",
     "vendors": [
-      "Unknown"
+      "Ardupilot"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -17409,7 +17482,9 @@
     "last_modified": "2026-05-13",
     "patch_available": true,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "Copter"
+    ],
     "published": "2026-05-13",
     "safety_impact": "MEDIUM",
     "score": 5.5,
@@ -17421,7 +17496,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-51394",
     "vendors": [
-      "Unknown"
+      "Ardupilot"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -17441,7 +17516,9 @@
     "last_modified": "2026-05-13",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "ArduRover (AP_InertialSensor_ADIS1647x.cpp, ADIS1647x Sensor component)"
+    ],
     "published": "2026-05-13",
     "safety_impact": "MEDIUM",
     "score": 6.2,
@@ -17451,7 +17528,7 @@
     ],
     "title": "CVE-2024-48519",
     "vendors": [
-      "Unknown"
+      "Ardupilot"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -17524,7 +17601,7 @@
     "technical_impact": "partial",
     "title": "OpenClaw bluebubbles Webhook monitor.ts handleBlueBubblesWebhookRequest improper authentication",
     "vendors": [
-      "Unknown"
+      "OpenClaw"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -19867,7 +19944,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama"
+      "Ollama"
     ],
     "published": "2026-05-04",
     "safety_impact": "LOW",
@@ -19903,7 +19980,9 @@
     "last_modified": "2026-05-01",
     "patch_available": true,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Micro-XRCE-DDS Agent"
+    ],
     "published": "2026-05-01",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -19915,7 +19994,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-63548",
     "vendors": [
-      "Unknown"
+      "eProsima"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -19937,7 +20016,9 @@
     "last_modified": "2026-05-01",
     "patch_available": true,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Micro-XRCE-DDS Agent"
+    ],
     "published": "2026-05-01",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -19949,7 +20030,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-63547",
     "vendors": [
-      "Unknown"
+      "eProsima"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -19985,7 +20066,7 @@
     "technical_impact": "partial",
     "title": "Improper Restriction of XML External Entity Reference vulnerability in Connext Professional (Core Libraries) allows Serialized Data External Linking.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -22231,7 +22312,7 @@
     ],
     "title": "Ollama Tensor Model Transfer transfer.go digestToPath path traversal",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -24048,7 +24129,7 @@
     "technical_impact": "partial",
     "title": "OpenClaw assertPublicHostname web-fetch.ts server-side request forgery",
     "vendors": [
-      "Unknown"
+      "OpenClaw"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -25111,7 +25192,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "langchain"
+      "LangChain"
     ],
     "published": "2026-04-09",
     "safety_impact": "LOW",
@@ -26265,7 +26346,7 @@
     ],
     "title": "Ollama Model Pull API download.go server-side request forgery",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -26445,7 +26526,7 @@
     "technical_impact": "partial",
     "title": "Improper Restriction of XML External Entity Reference vulnerability in RTI Connext Professional (Routing Service,Observability Collector,Recording Service,Queueing Service,Cloud Discovery Service) allows Serialized Data External Linking, Data Serializat...",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -26517,7 +26598,7 @@
     "technical_impact": "total",
     "title": "llama.cpp: Unauthenticated RCE via GRAPH_COMPUTE buffer=0 bypass in llama.cpp RPC backend",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -26553,7 +26634,7 @@
     "technical_impact": "partial",
     "title": "Buffer Over-read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -28168,7 +28249,7 @@
     "technical_impact": "total",
     "title": "llama.cpp has a Heap Buffer Overflow via Integer Overflow in GGUF Tensor Parsing",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -28409,7 +28490,7 @@
     ],
     "title": "PyTorch pt2 Loading deserialization",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -32362,7 +32443,7 @@
     "technical_impact": "partial",
     "title": "OpenClaw File Existence tools.exec.safeBins information exposure",
     "vendors": [
-      "Unknown"
+      "OpenClaw"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -32399,7 +32480,7 @@
     "technical_impact": "partial",
     "title": "OpenClaw Skill Env applySkillConfigenvOverrides code injection",
     "vendors": [
-      "Unknown"
+      "OpenClaw"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -32423,7 +32504,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-03-12",
     "safety_impact": "MEDIUM",
@@ -32472,7 +32553,7 @@
     "technical_impact": "total",
     "title": "llama.cpp has a Heap Buffer Overflow via Integer Overflow in `mem_size` Calculation — Bypass of CVE-2025-53630 Fix",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -32496,7 +32577,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-03-11",
     "safety_impact": "LOW",
@@ -32532,7 +32613,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw",
+      "OpenClaw",
       "voice-call"
     ],
     "published": "2026-03-11",
@@ -32569,7 +32650,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-03-11",
     "safety_impact": "LOW",
@@ -32605,7 +32686,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-03-11",
     "safety_impact": "LOW",
@@ -32641,7 +32722,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-03-11",
     "safety_impact": "MEDIUM",
@@ -32676,7 +32757,9 @@
     "last_modified": "2026-03-12",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "OpenClaw"
+    ],
     "published": "2026-03-11",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -32689,7 +32772,7 @@
     "technical_impact": "total",
     "title": "CVE-2026-30741",
     "vendors": [
-      "Unknown"
+      "OpenClaw"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -32711,7 +32794,9 @@
     "last_modified": "2026-03-11",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2026-03-10",
     "safety_impact": "HIGH",
     "score": 8.1,
@@ -32724,7 +32809,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-26742",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -32746,7 +32831,9 @@
     "last_modified": "2026-03-11",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2026-03-10",
     "safety_impact": "HIGH",
     "score": 8.1,
@@ -32760,7 +32847,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-26741",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -34367,7 +34454,11 @@
     "last_modified": "2026-03-04",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "Mavic Mini Firmware",
+      "Spark Firmware",
+      "Mini SE Firmware"
+    ],
     "published": "2026-03-04",
     "safety_impact": "HIGH",
     "score": 7.5,
@@ -34379,7 +34470,7 @@
     "technical_impact": "partial",
     "title": "CVE-2026-26673",
     "vendors": [
-      "Unknown"
+      "DJI"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -34452,7 +34543,7 @@
     "technical_impact": "total",
     "title": "Unitree UPK files Hard-Coded Key",
     "vendors": [
-      "Unitree"
+      "Unitree Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -34488,7 +34579,7 @@
     "technical_impact": "partial",
     "title": "Unitree Go2 Mobile Program Tampering Enables Root RCE",
     "vendors": [
-      "UnitreeRobotics"
+      "Unitree Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -34524,7 +34615,7 @@
     "technical_impact": "total",
     "title": "Unitree Go2 Missing DDS Authentication Enables Adjacent RCE",
     "vendors": [
-      "UnitreeRobotics"
+      "Unitree Robotics"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -34547,7 +34638,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-21",
     "safety_impact": "LOW",
@@ -34583,7 +34674,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-21",
     "safety_impact": "LOW",
@@ -34619,7 +34710,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-21",
     "safety_impact": "LOW",
@@ -34655,7 +34746,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-21",
     "safety_impact": "LOW",
@@ -34691,7 +34782,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-21",
     "safety_impact": "LOW",
@@ -34727,7 +34818,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-21",
     "safety_impact": "LOW",
@@ -34776,7 +34867,7 @@
     "technical_impact": "total",
     "title": "TensorFlow HDF5 Library Uncontrolled Search Path Element Local Privilege Escalation Vulnerability",
     "vendors": [
-      "TensorFlow"
+      "Google"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -34799,7 +34890,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -34835,7 +34926,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -34871,7 +34962,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -34907,7 +34998,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -34944,7 +35035,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -34980,7 +35071,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35016,7 +35107,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35053,7 +35144,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35089,7 +35180,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35125,7 +35216,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw",
+      "OpenClaw",
       "clawdbot"
     ],
     "published": "2026-02-19",
@@ -35163,7 +35254,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35199,7 +35290,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35235,7 +35326,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "MEDIUM",
@@ -35271,7 +35362,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35307,7 +35398,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35343,7 +35434,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35379,7 +35470,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35415,7 +35506,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "LOW",
@@ -35451,7 +35542,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw",
+      "OpenClaw",
       "clawdbot"
     ],
     "published": "2026-02-19",
@@ -35488,7 +35579,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw",
+      "OpenClaw",
       "@openclaw/bluebubbles"
     ],
     "published": "2026-02-19",
@@ -35526,7 +35617,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-19",
     "safety_impact": "MEDIUM",
@@ -35600,7 +35691,7 @@
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
     "products": [
-      "navigation2"
+      "navigation 2"
     ],
     "published": "2026-02-12",
     "safety_impact": "MEDIUM",
@@ -35674,7 +35765,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-06",
     "safety_impact": "MEDIUM",
@@ -35724,7 +35815,7 @@
     "technical_impact": "partial",
     "title": "ggml-org llama.cpp GBNF Grammar llama-grammar.cpp llama_grammar_advance_stack stack-based overflow",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -35748,7 +35839,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-04",
     "safety_impact": "LOW",
@@ -35785,7 +35876,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "openclaw"
+      "OpenClaw"
     ],
     "published": "2026-02-04",
     "safety_impact": "MEDIUM",
@@ -36224,7 +36315,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "pytorch"
+      "PyTorch"
     ],
     "published": "2026-01-27",
     "safety_impact": "MEDIUM",
@@ -36238,7 +36329,7 @@
     "technical_impact": "total",
     "title": "PyTorch Vulnerable to Remote Code Execution via Untrusted Checkpoint Files",
     "vendors": [
-      "PyTorch"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -36261,7 +36352,9 @@
     "last_modified": "2026-01-22",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2026-01-21",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -36273,7 +36366,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-66960",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -36296,7 +36389,9 @@
     "last_modified": "2026-01-22",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2026-01-21",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -36308,7 +36403,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-66959",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -36418,7 +36513,7 @@
     "technical_impact": "total",
     "title": "llama.cpp has Out-of-bounds Write in llama-server",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -36478,7 +36573,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "langchain"
+      "LangChain"
     ],
     "published": "2025-12-23",
     "safety_impact": "LOW",
@@ -36513,7 +36608,9 @@
     "last_modified": "2025-12-23",
     "patch_available": true,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "OpenDDS"
+    ],
     "published": "2025-12-23",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -36525,7 +36622,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-67111",
     "vendors": [
-      "Unknown"
+      "OpenDDS"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -36547,7 +36644,9 @@
     "last_modified": "2025-12-23",
     "patch_available": true,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Eclipse Cyclone DDS"
+    ],
     "published": "2025-12-23",
     "safety_impact": "MEDIUM",
     "score": 10.0,
@@ -36559,7 +36658,7 @@
     "technical_impact": "total",
     "title": "CVE-2025-67109",
     "vendors": [
-      "Unknown"
+      "Eclipse Foundation"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -36581,7 +36680,9 @@
     "last_modified": "2025-12-23",
     "patch_available": false,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Fast-DDS"
+    ],
     "published": "2025-12-23",
     "safety_impact": "MEDIUM",
     "score": 10.0,
@@ -36593,7 +36694,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-67108",
     "vendors": [
-      "Unknown"
+      "eProsima"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -36616,7 +36717,9 @@
     "last_modified": "2025-12-23",
     "patch_available": false,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Fast-DDS"
+    ],
     "published": "2025-12-23",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -36628,7 +36731,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-65865",
     "vendors": [
-      "Unknown"
+      "eProsima"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -36794,7 +36897,9 @@
     "last_modified": "2026-01-22",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2025-12-18",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -36806,7 +36911,7 @@
     "technical_impact": "total",
     "title": "CVE-2025-63389",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -36878,7 +36983,7 @@
     "technical_impact": "partial",
     "title": "Exposure of Private Personal Information to an Unauthorized Actor vulnerability in RTI Connext Professional (Core Libraries) allows Sniffing Network Traffic.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -36914,7 +37019,7 @@
     "technical_impact": "partial",
     "title": "ggml-org whisper.cpp common-whisper.cpp read_audio_data use after free",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -37084,7 +37189,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "langchain"
+      "LangChain"
     ],
     "published": "2025-11-21",
     "safety_impact": "LOW",
@@ -37119,7 +37224,9 @@
     "last_modified": "2025-11-18",
     "patch_available": false,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Fast-DDS"
+    ],
     "published": "2025-11-18",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -37131,7 +37238,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-63829",
     "vendors": [
-      "Unknown"
+      "eProsima"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -37263,7 +37370,9 @@
     "last_modified": "2025-11-13",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-11-12",
     "safety_impact": "LOW",
     "score": 3.3,
@@ -37275,7 +37384,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-63396",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -37333,7 +37442,9 @@
     "last_modified": "2025-10-30",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "UgCS"
+    ],
     "published": "2025-10-29",
     "safety_impact": "MEDIUM",
     "score": 8.2,
@@ -37345,7 +37456,7 @@
     "technical_impact": "total",
     "title": "CVE-2025-60595",
     "vendors": [
-      "Unknown"
+      "SPH Engineering"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -37733,7 +37844,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "allegroai/clearml"
+      "ClearML"
     ],
     "published": "2025-10-05",
     "safety_impact": "LOW",
@@ -37786,7 +37897,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-60251",
     "vendors": [
-      "Unitree"
+      "Unitree Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -37826,7 +37937,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-60250",
     "vendors": [
-      "Unitree"
+      "Unitree Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -37866,7 +37977,7 @@
     "technical_impact": "total",
     "title": "CVE-2025-60017",
     "vendors": [
-      "Unitree"
+      "Unitree Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -37904,7 +38015,7 @@
     "technical_impact": "total",
     "title": "Unitree Multiple Robotic Products Command Injection",
     "vendors": [
-      "Unitree"
+      "Unitree Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -37940,7 +38051,7 @@
     "technical_impact": "partial",
     "title": "BehaviorTree XML Parser xml_parsing.cpp loadDocImpl null pointer dereference",
     "vendors": [
-      "Unknown"
+      "BehaviorTree"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -37978,7 +38089,7 @@
     "technical_impact": "partial",
     "title": "BehaviorTree Diagnostic Message script_parser.cpp ParseScript stack-based overflow",
     "vendors": [
-      "Unknown"
+      "BehaviorTree"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38015,7 +38126,7 @@
     "technical_impact": "partial",
     "title": "BehaviorTree json_export.cpp fromJson null pointer dereference",
     "vendors": [
-      "Unknown"
+      "BehaviorTree"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38038,7 +38149,9 @@
     "last_modified": "2025-09-26",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -38050,7 +38163,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-55560",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38072,7 +38185,9 @@
     "last_modified": "2025-09-26",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -38084,7 +38199,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-55558",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38106,7 +38221,9 @@
     "last_modified": "2025-09-29",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -38118,7 +38235,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-55557",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38140,7 +38257,9 @@
     "last_modified": "2025-09-26",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "TensorFlow"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 6.5,
@@ -38153,7 +38272,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-55556",
     "vendors": [
-      "Unknown"
+      "Google"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38175,7 +38294,9 @@
     "last_modified": "2025-09-26",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 5.3,
@@ -38187,7 +38308,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-55554",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38209,7 +38330,9 @@
     "last_modified": "2025-09-29",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -38221,7 +38344,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-55553",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38243,7 +38366,9 @@
     "last_modified": "2025-09-29",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -38255,7 +38380,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-55551",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38277,7 +38402,9 @@
     "last_modified": "2025-09-25",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 5.3,
@@ -38289,7 +38416,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-46153",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38311,7 +38438,9 @@
     "last_modified": "2025-09-25",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 5.3,
@@ -38324,7 +38453,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-46152",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38345,7 +38474,9 @@
     "last_modified": "2025-09-25",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 5.3,
@@ -38358,7 +38489,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-46150",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38381,7 +38512,9 @@
     "last_modified": "2025-09-25",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 5.3,
@@ -38393,7 +38526,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-46149",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38414,7 +38547,9 @@
     "last_modified": "2025-09-25",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2025-09-25",
     "safety_impact": "LOW",
     "score": 5.3,
@@ -38427,7 +38562,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-46148",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38502,7 +38637,7 @@
     "technical_impact": "partial",
     "title": "Use After Free vulnerability in RTI Connext Professional (Security Plugins) allows File Manipulation.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -38538,7 +38673,7 @@
     "technical_impact": "partial",
     "title": "Untrusted Pointer Dereference vulnerability in RTI Connext Professional (Core Libraries) allows Pointer Manipulation.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -38574,7 +38709,7 @@
     "technical_impact": "partial",
     "title": "Buffer Over-read, Off-by-one Error vulnerability in RTI Connext Professional (Core Libraries) allows File Manipulation, Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -38611,7 +38746,7 @@
     "technical_impact": "partial",
     "title": "Untrusted Pointer Dereference vulnerability in RTI Connext Professional (Core Libraries) allows Pointer Manipulation.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -38852,7 +38987,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "huggingface/transformers"
+      "Transformers"
     ],
     "published": "2025-09-12",
     "safety_impact": "LOW",
@@ -38944,7 +39079,7 @@
     "technical_impact": "partial",
     "title": "ECOVACS Vacuum and Base Station Hard-Coded AES Encryption",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -38985,7 +39120,7 @@
     "technical_impact": "total",
     "title": "ECOVACS Vacuum and Base Station accept unsigned firmware",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -39024,7 +39159,7 @@
     "technical_impact": "partial",
     "title": "ECOVACS Vacuum and Base Station Hard-Coded WPA2-PSK",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -39048,7 +39183,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "langchain-ai/langchain"
+      "LangChain"
     ],
     "published": "2025-09-04",
     "safety_impact": "LOW",
@@ -39381,7 +39516,9 @@
     "last_modified": "2025-08-07",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2025-08-07",
     "safety_impact": "LOW",
     "score": 6.6,
@@ -39393,7 +39530,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-44779",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40029,7 +40166,9 @@
     "last_modified": "2025-07-25",
     "patch_available": false,
     "primary_domain": "Humanoid & Legged Robot",
-    "products": [],
+    "products": [
+      "Go1 Firmware"
+    ],
     "published": "2025-07-25",
     "safety_impact": "HIGH",
     "score": 7.1,
@@ -40042,7 +40181,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-45467",
     "vendors": [
-      "Unknown"
+      "Unitree Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40064,7 +40203,9 @@
     "last_modified": "2025-07-25",
     "patch_available": false,
     "primary_domain": "Humanoid & Legged Robot",
-    "products": [],
+    "products": [
+      "Go1 Firmware"
+    ],
     "published": "2025-07-25",
     "safety_impact": "HIGH",
     "score": 8.8,
@@ -40077,7 +40218,7 @@
     "technical_impact": "total",
     "title": "CVE-2025-45466",
     "vendors": [
-      "Unknown"
+      "Unitree Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40099,7 +40240,9 @@
     "last_modified": "2025-10-17",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2025-07-22",
     "safety_impact": "LOW",
     "score": 6.9,
@@ -40111,7 +40254,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-51471",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -40148,7 +40291,7 @@
     "technical_impact": "total",
     "title": "Unsafe use of eval() method in rosbag tool",
     "vendors": [
-      "Open Source Robotics Foundation"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40185,7 +40328,7 @@
     "technical_impact": "total",
     "title": "Unsafe use of eval() method in rostopic echo tool",
     "vendors": [
-      "Open Source Robotics Foundation"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40222,7 +40365,7 @@
     "technical_impact": "total",
     "title": "Unsafe use of eval() method in rostopic hz tool",
     "vendors": [
-      "Open Source Robotics Foundation"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40259,7 +40402,7 @@
     "technical_impact": "total",
     "title": "Unsafe use of eval() method in roslaunch tool",
     "vendors": [
-      "Open Source Robotics Foundation"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40296,7 +40439,7 @@
     "technical_impact": "total",
     "title": "Unsafe use of eval() method in rosparam tool",
     "vendors": [
-      "Open Source Robotics Foundation"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40333,7 +40476,7 @@
     "technical_impact": "partial",
     "title": "Integer Overflow in GGUF Parser can lead to Heap Out-of-Bounds Read/Write in gguf",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -40356,7 +40499,9 @@
     "last_modified": "2025-07-15",
     "patch_available": false,
     "primary_domain": "Service & Companion Robot",
-    "products": [],
+    "products": [
+      "Deebot T10"
+    ],
     "published": "2025-07-10",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -40368,7 +40513,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-44251",
     "vendors": [
-      "Unknown"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -40391,7 +40536,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "huggingface/transformers"
+      "Transformers"
     ],
     "published": "2025-07-07",
     "safety_impact": "LOW",
@@ -40440,7 +40585,7 @@
     "technical_impact": "total",
     "title": "llama.cpp tokenizer signed vs. unsigned heap overflow",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40478,7 +40623,7 @@
     "technical_impact": "total",
     "title": "llama.cpp Vulnerable to Buffer Overflow via Malicious GGUF Model",
     "vendors": [
-      "ggml (llama.cpp)"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40515,7 +40660,7 @@
     "technical_impact": "partial",
     "title": "PX4-Autopilot TRAJECTORY_REPRESENTATION_WAYPOINTS Message mavlink_receiver.cpp stack-based overflow",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -40552,7 +40697,7 @@
     "technical_impact": "partial",
     "title": "Disclosure of Alibaba (OSS) Keys In Ecovacs Home Android and iOS Mobile Applications",
     "vendors": [
-      "Ecovacs"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -40575,7 +40720,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama/ollama"
+      "Ollama"
     ],
     "published": "2025-05-16",
     "safety_impact": "LOW",
@@ -40624,7 +40769,7 @@
     "technical_impact": "partial",
     "title": "CVE-2025-22892",
     "vendors": [
-      "Unknown"
+      "Intel"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -40660,7 +40805,7 @@
     "technical_impact": "total",
     "title": "Out-of-bounds Read, Out-of-bounds Write vulnerability in RTI Connext Professional (Recording Service) allows Overflow Buffers, Overread Buffers.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -40697,7 +40842,7 @@
     "technical_impact": "partial",
     "title": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'), Stack-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Variables and Tags.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -40734,7 +40879,7 @@
     "technical_impact": "partial",
     "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Variables and Tags.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -40770,7 +40915,7 @@
     "technical_impact": "partial",
     "title": "PyTorch nccl.py torch.cuda.nccl.reduce denial of service",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -40901,7 +41046,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "pytorch"
+      "PyTorch"
     ],
     "published": "2025-04-18",
     "safety_impact": "MEDIUM",
@@ -40914,7 +41059,7 @@
     "technical_impact": "total",
     "title": "PyTorch: `torch.load` with `weights_only=True` leads to remote code execution",
     "vendors": [
-      "PyTorch"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -40950,7 +41095,7 @@
     "technical_impact": "partial",
     "title": "PyTorch LossCTC.cpp torch.nn.functional.ctc_loss denial of service",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -40986,7 +41131,7 @@
     "technical_impact": "partial",
     "title": "PyTorch CUDACachingAllocator.cpp torch.cuda.memory.caching_allocator_delete memory corruption",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41022,7 +41167,7 @@
     "technical_impact": "partial",
     "title": "PyTorch torch.jit.jit_module_from_flatbuffer memory corruption",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41058,7 +41203,7 @@
     "technical_impact": "total",
     "title": "Use of unsafe yaml load in dynparam",
     "vendors": [
-      "Open Source Robotics Foundation"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41095,7 +41240,7 @@
     "technical_impact": "partial",
     "title": "PyTorch torch.lstm_cell memory corruption",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41131,7 +41276,7 @@
     "technical_impact": "partial",
     "title": "PyTorch torch.jit.script memory corruption",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41167,7 +41312,7 @@
     "technical_impact": "partial",
     "title": "PyTorch torch.nn.utils.rnn.unpack_sequence memory corruption",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41203,7 +41348,7 @@
     "technical_impact": "partial",
     "title": "PyTorch torch.nn.utils.rnn.pad_packed_sequence memory corruption",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41239,7 +41384,7 @@
     "technical_impact": "partial",
     "title": "PyTorch torch.mkldnn_max_pool2d denial of service",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -41276,7 +41421,7 @@
     "technical_impact": "total",
     "title": "Unitree Go1 Robot Dog Backdoor Control Channel",
     "vendors": [
-      "Unitree"
+      "Unitree Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41299,7 +41444,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama/ollama"
+      "Ollama"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41335,7 +41480,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama/ollama"
+      "Ollama"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41372,7 +41517,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama/ollama"
+      "Ollama"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41408,7 +41553,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "haotian-liu/llava"
+      "llava"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41444,7 +41589,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama/ollama"
+      "Ollama"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41480,7 +41625,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama/ollama"
+      "Ollama"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41516,7 +41661,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "haotian-liu/llava"
+      "llava"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41552,7 +41697,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "ollama/ollama"
+      "Ollama"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41589,7 +41734,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "haotian-liu/llava"
+      "llava"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41625,7 +41770,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "langchain-ai/langchain"
+      "LangChain"
     ],
     "published": "2025-03-20",
     "safety_impact": "LOW",
@@ -41747,7 +41892,7 @@
     "technical_impact": "partial",
     "title": "PyTorch Quantized Sigmoid Module nnq_Sigmoid initialization",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41783,7 +41928,7 @@
     "technical_impact": "partial",
     "title": "PyTorch Tuple torch.ops.profiler._call_end_callbacks_on_jit_fut memory corruption",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -41928,7 +42073,7 @@
     "technical_impact": "total",
     "title": "ECOVACS lawnmowers and vacuums deterministic firmware encryption key",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -41972,7 +42117,7 @@
       "DEEBOT X1 PLUS",
       "DEEBOT X1S PRO PLUS",
       "DEEBOT T10 TURBO",
-      "DEEBOT T10"
+      "Deebot T10"
     ],
     "published": "2025-01-23",
     "safety_impact": "MEDIUM",
@@ -41986,7 +42131,7 @@
     "technical_impact": "total",
     "title": "ECOVACS lawnmowers and vacuums do not properly validate TLS certificates",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42023,7 +42168,7 @@
     "technical_impact": "total",
     "title": "ECOVACS HOME mobile app plugins do not properly validate TLS certificates",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42060,7 +42205,7 @@
     "technical_impact": "partial",
     "title": "ECOVACS lawnmowers and vacuums insecurely store audio warning files",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42097,7 +42242,7 @@
     "technical_impact": "partial",
     "title": "ECOVACS lawnmower and vacuum cloud service live video PIN bypass",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42146,7 +42291,7 @@
     "technical_impact": "total",
     "title": "ECOVACS robot lawnmowers and vacuums command injection",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42183,7 +42328,7 @@
     "technical_impact": "partial",
     "title": "ECOVACS lawnmowers cleartext storage of anti-theft PIN",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42220,7 +42365,7 @@
     "technical_impact": "partial",
     "title": "ECOVACS lawnmowers and vacuums static BLE GATT encryption key",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42258,7 +42403,7 @@
     "technical_impact": "total",
     "title": "ECOVACS lawnmowers and vacuums deterministic root password",
     "vendors": [
-      "ECOVACS"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42317,7 +42462,10 @@
     "last_modified": "2025-02-03",
     "patch_available": true,
     "primary_domain": "Service & Companion Robot",
-    "products": [],
+    "products": [
+      "Deebot T20 OMNI",
+      "Deebot T20e OMNI"
+    ],
     "published": "2025-01-14",
     "safety_impact": "MEDIUM",
     "score": 7.4,
@@ -42330,7 +42478,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-42911",
     "vendors": [
-      "Unknown"
+      "ECOVACS Robotics"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -42460,7 +42608,9 @@
     "last_modified": "2025-01-08",
     "patch_available": true,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2025-01-07",
     "safety_impact": "HIGH",
     "score": 7.9,
@@ -42472,7 +42622,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-40427",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42616,7 +42766,7 @@
     "technical_impact": "partial",
     "title": "Potential stack corruption in Routing Service when using a malicious XML configuration document",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42652,7 +42802,7 @@
     "technical_impact": "partial",
     "title": "Potential stack buffer write overflow in Persistence Service while parsing malicious environment variable on non-Windows systems",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42688,7 +42838,7 @@
     "technical_impact": "partial",
     "title": "Potential stack buffer write overflow in Connext applications while parsing malicious license file",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42724,7 +42874,7 @@
     "technical_impact": "partial",
     "title": "Potential stack buffer write overflow in Connext applications while parsing malicious XML types document",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42760,7 +42910,7 @@
     "technical_impact": "partial",
     "title": "Potential stack buffer write overflow in Connext applications while parsing malicious XML types document",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42796,7 +42946,7 @@
     "technical_impact": "partial",
     "title": "Potential stack buffer overflow when parsing an XML type",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42832,7 +42982,7 @@
     "technical_impact": "partial",
     "title": "Potential stack overflow when using XML configuration file referencing environment variables",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42868,7 +43018,7 @@
     "technical_impact": "total",
     "title": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'), Heap-based Buffer Overflow, Integer Overflow or Wraparound vulnerability in RTI Connext Professional (Security Plugins) allows Overflow Variables and Tags.",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -42906,7 +43056,7 @@
     "technical_impact": "partial",
     "title": "Potential arbitrary command execution in System Designer while parsing malicious HTTP/REST requests",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42942,7 +43092,7 @@
     "technical_impact": "partial",
     "title": "Potential arbitrary SQL query execution in Queuing Service while parsing malicious remote commands or configuration files",
     "vendors": [
-      "RTI"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -42965,7 +43115,9 @@
     "last_modified": "2024-12-11",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -42977,7 +43129,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-44856",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43000,7 +43152,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -43012,7 +43166,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-44855",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43035,7 +43189,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -43047,7 +43203,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-44854",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43070,7 +43226,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -43082,7 +43240,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-44853",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43105,7 +43263,9 @@
     "last_modified": "2024-12-11",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43117,7 +43277,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-44852",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43140,7 +43300,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "HIGH",
     "score": 9.8,
@@ -43152,7 +43314,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-41650",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43175,7 +43337,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "HIGH",
     "score": 9.8,
@@ -43187,7 +43351,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-41649",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43210,7 +43374,9 @@
     "last_modified": "2024-12-11",
     "patch_available": false,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "HIGH",
     "score": 9.8,
@@ -43222,7 +43388,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-41648",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43245,7 +43411,9 @@
     "last_modified": "2024-12-10",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "HIGH",
     "score": 9.8,
@@ -43257,7 +43425,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-41647",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43280,7 +43448,9 @@
     "last_modified": "2024-12-11",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "HIGH",
     "score": 9.8,
@@ -43292,7 +43462,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-41646",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43315,7 +43485,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "HIGH",
     "score": 9.8,
@@ -43327,7 +43499,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-41645",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43350,7 +43522,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43362,7 +43536,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-41644",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43385,7 +43559,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43397,7 +43573,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-38927",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43420,7 +43596,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43432,7 +43610,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-38926",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43455,7 +43633,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43467,7 +43647,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-38925",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43490,7 +43670,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43502,7 +43684,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-38924",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43525,7 +43707,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43537,7 +43721,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-38923",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43560,7 +43744,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43572,7 +43758,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-38922",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43595,7 +43781,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-06",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43607,7 +43795,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-38921",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -43630,7 +43818,10 @@
     "last_modified": "2024-12-06",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robotic Operating System 2 (ROS2)",
+      "Nav2"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 9.1,
@@ -43642,7 +43833,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-38920",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -43665,7 +43856,10 @@
     "last_modified": "2024-12-06",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robotic Operating System 2 (ROS2)",
+      "Nav2"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -43677,7 +43871,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-38910",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -43700,7 +43894,10 @@
     "last_modified": "2024-12-06",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robotic Operating System 2 (ROS2)",
+      "Nav2"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43712,7 +43909,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-37863",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -43735,7 +43932,9 @@
     "last_modified": "2024-12-06",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robotic Operating System 2 ROS2 navigation2"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 7.3,
@@ -43747,7 +43946,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-37862",
     "vendors": [
-      "Unknown"
+      "Open Robotic"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -43770,7 +43969,10 @@
     "last_modified": "2024-12-06",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robotic Operating System 2 (ROS2)",
+      "Nav2"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 9.8,
@@ -43782,7 +43984,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-37861",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -43804,7 +44006,9 @@
     "last_modified": "2024-12-06",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "ROS2 navigation2"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 7.3,
@@ -43816,7 +44020,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-37860",
     "vendors": [
-      "Unknown"
+      "Open Robotic Operating System 2"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -43839,7 +44043,10 @@
     "last_modified": "2024-12-06",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robotic Operating System 2 (ROS2) navigation2",
+      "navigation 2"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 7.8,
@@ -43851,7 +44058,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-30964",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -43874,7 +44081,10 @@
     "last_modified": "2024-12-06",
     "patch_available": false,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robotic Operating System 2 (ROS2) navigation2",
+      "navigation 2"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 7.8,
@@ -43886,7 +44096,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-30963",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -43909,7 +44119,9 @@
     "last_modified": "2025-01-09",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-05",
     "safety_impact": "HIGH",
     "score": 7.8,
@@ -43921,7 +44133,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-30962",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -43944,7 +44156,9 @@
     "last_modified": "2024-12-11",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-12-05",
     "safety_impact": "MEDIUM",
     "score": 7.8,
@@ -43956,7 +44170,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-30961",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44051,7 +44265,9 @@
     "last_modified": "2024-11-18",
     "patch_available": true,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "Remote ID Module HSRID01"
+    ],
     "published": "2024-11-17",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -44064,7 +44280,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-52876",
     "vendors": [
-      "Unknown"
+      "Holy Stone"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -44100,7 +44316,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-32048",
     "vendors": [
-      "Unknown"
+      "Intel"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -44194,7 +44410,9 @@
     "last_modified": "2024-11-01",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2024-10-31",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -44206,7 +44424,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-39722",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44228,7 +44446,9 @@
     "last_modified": "2024-11-01",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2024-10-31",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -44240,7 +44460,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-39721",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44262,7 +44482,9 @@
     "last_modified": "2024-11-01",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2024-10-31",
     "safety_impact": "LOW",
     "score": 8.2,
@@ -44274,7 +44496,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-39720",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44296,7 +44518,9 @@
     "last_modified": "2024-11-01",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2024-10-31",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -44308,7 +44532,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-39719",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44329,7 +44553,9 @@
     "last_modified": "2025-01-09",
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2024-10-29",
     "safety_impact": "LOW",
     "score": 9.8,
@@ -44341,7 +44567,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-48063",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44362,7 +44588,9 @@
     "last_modified": "2024-10-16",
     "patch_available": false,
     "primary_domain": "Service & Companion Robot",
-    "products": [],
+    "products": [
+      "com.ilife.home.global"
+    ],
     "published": "2024-10-14",
     "safety_impact": "LOW",
     "score": 5.3,
@@ -44374,7 +44602,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-48790",
     "vendors": [
-      "Unknown"
+      "ILIFE"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -44545,7 +44773,9 @@
     "last_modified": "2024-08-29",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2024-08-29",
     "safety_impact": "LOW",
     "score": 7.5,
@@ -44557,7 +44787,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-45436",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44593,7 +44823,7 @@
     "technical_impact": "total",
     "title": "llama.cpp allows write-what-where in rpc_server::set_tensor",
     "vendors": [
-      "ggerganov"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44629,7 +44859,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp allows Arbitrary Address Read in rpc_server::get_tensor",
     "vendors": [
-      "ggerganov"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44665,7 +44895,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp global-buffer-overflow in ggml_type_size",
     "vendors": [
-      "ggerganov"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44701,7 +44931,7 @@
     "technical_impact": "total",
     "title": "W&B Weave server remote arbitrary file leak and privilege escalation",
     "vendors": [
-      "Unknown"
+      "Weights & Biases"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -44725,7 +44955,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "tensorflow"
+      "TensorFlow"
     ],
     "published": "2024-07-30",
     "safety_impact": "LOW",
@@ -44738,7 +44968,7 @@
     "technical_impact": "partial",
     "title": "TensorFlow segfault in array_ops.upper_bound",
     "vendors": [
-      "tensorflow"
+      "Google"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -44774,7 +45004,7 @@
     "technical_impact": "partial",
     "title": "llama.cpp null pointer dereference in gguf_init_from_file",
     "vendors": [
-      "ggerganov"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44796,7 +45026,9 @@
     "last_modified": "2024-08-14",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2024-06-25",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -44808,7 +45040,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-38952",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44830,7 +45062,9 @@
     "last_modified": "2024-10-28",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2024-06-25",
     "safety_impact": "HIGH",
     "score": 6.5,
@@ -44843,7 +45077,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-38951",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -44938,7 +45172,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "langchain-ai/langchain"
+      "LangChain"
     ],
     "published": "2024-06-06",
     "safety_impact": "LOW",
@@ -44973,7 +45207,9 @@
     "last_modified": "2025-03-27",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2024-05-31",
     "safety_impact": "MEDIUM",
     "score": 8.8,
@@ -44985,7 +45221,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-37032",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45007,7 +45243,9 @@
     "last_modified": "2025-08-27",
     "patch_available": true,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Connext Professional"
+    ],
     "published": "2024-05-21",
     "safety_impact": "MEDIUM",
     "score": 7.3,
@@ -45019,7 +45257,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-25724",
     "vendors": [
-      "Unknown"
+      "Real-Time Innovations (RTI)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45296,7 +45534,9 @@
     "last_modified": "2026-07-09",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "ANAFI Firmware"
+    ],
     "published": "2024-05-03",
     "safety_impact": "HIGH",
     "score": 7.5,
@@ -45309,7 +45549,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-33844",
     "vendors": [
-      "Unknown"
+      "Parrot"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -45331,7 +45571,9 @@
     "last_modified": "2024-09-06",
     "patch_available": true,
     "primary_domain": "Autonomous Vehicle AI",
-    "products": [],
+    "products": [
+      "CARLA"
+    ],
     "published": "2024-04-29",
     "safety_impact": "LOW",
     "score": 5.9,
@@ -45379,7 +45621,7 @@
     "technical_impact": "total",
     "title": "Use of Uninitialized Variable Vulnerability in llama.cpp",
     "vendors": [
-      "ggerganov"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45401,7 +45643,9 @@
     "last_modified": "2024-08-02",
     "patch_available": true,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2024-04-23",
     "safety_impact": "HIGH",
     "score": 5.6,
@@ -45413,7 +45657,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-30800",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45435,7 +45679,9 @@
     "last_modified": "2024-11-22",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2024-04-22",
     "safety_impact": "HIGH",
     "score": 4.4,
@@ -45447,7 +45693,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-30799",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45469,7 +45715,9 @@
     "last_modified": "2024-08-02",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2024-04-19",
     "safety_impact": "LOW",
     "score": 5.5,
@@ -45482,7 +45730,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-31584",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45504,7 +45752,9 @@
     "last_modified": "2024-08-02",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2024-04-17",
     "safety_impact": "LOW",
     "score": 7.8,
@@ -45516,7 +45766,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-31583",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45538,7 +45788,9 @@
     "last_modified": "2025-03-28",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "PyTorch"
+    ],
     "published": "2024-04-17",
     "safety_impact": "LOW",
     "score": 4.0,
@@ -45550,7 +45802,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-31580",
     "vendors": [
-      "Unknown"
+      "PyTorch Foundation"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45609,7 +45861,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "langchain-ai/langchain"
+      "LangChain"
     ],
     "published": "2024-04-16",
     "safety_impact": "LOW",
@@ -45644,7 +45896,9 @@
     "last_modified": "2024-08-02",
     "patch_available": true,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Fast-DDS"
+    ],
     "published": "2024-04-11",
     "safety_impact": "MEDIUM",
     "score": 5.5,
@@ -45656,7 +45910,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-30917",
     "vendors": [
-      "Unknown"
+      "eProsima"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45679,7 +45933,9 @@
     "last_modified": "2025-02-10",
     "patch_available": true,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Fast-DDS"
+    ],
     "published": "2024-04-11",
     "safety_impact": "MEDIUM",
     "score": 7.1,
@@ -45691,7 +45947,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-30916",
     "vendors": [
-      "Unknown"
+      "eProsima"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -45713,7 +45969,9 @@
     "last_modified": "2025-03-25",
     "patch_available": false,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "OpenDDS"
+    ],
     "published": "2024-04-11",
     "safety_impact": "MEDIUM",
     "score": 4.3,
@@ -45725,7 +45983,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-30915",
     "vendors": [
-      "Unknown"
+      "OpenDDS"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45747,7 +46005,9 @@
     "last_modified": "2024-08-02",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2024-04-10",
     "safety_impact": "HIGH",
     "score": 6.6,
@@ -45759,7 +46019,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-29460",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -45781,7 +46041,9 @@
     "last_modified": "2025-03-26",
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
-    "products": [],
+    "products": [
+      "Ollama"
+    ],
     "published": "2024-04-08",
     "safety_impact": "LOW",
     "score": 6.6,
@@ -45793,7 +46055,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-28224",
     "vendors": [
-      "Unknown"
+      "Ollama"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46225,7 +46487,9 @@
     "last_modified": "2024-08-02",
     "patch_available": true,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "Fast-DDS"
+    ],
     "published": "2024-03-19",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -46237,7 +46501,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-26369",
     "vendors": [
-      "Unknown"
+      "eProsima"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -46260,7 +46524,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "paddlepaddle/paddle"
+      "PaddlePaddle"
     ],
     "published": "2024-03-07",
     "safety_impact": "MEDIUM",
@@ -46273,7 +46537,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-0917",
     "vendors": [
-      "paddlepaddle"
+      "Baidu"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46296,7 +46560,7 @@
     "patch_available": true,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "paddlepaddle/paddle"
+      "PaddlePaddle"
     ],
     "published": "2024-03-07",
     "safety_impact": "LOW",
@@ -46309,7 +46573,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-0818",
     "vendors": [
-      "paddlepaddle"
+      "Baidu"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46332,7 +46596,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "paddlepaddle/paddle"
+      "PaddlePaddle"
     ],
     "published": "2024-03-07",
     "safety_impact": "LOW",
@@ -46345,7 +46609,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-0815",
     "vendors": [
-      "paddlepaddle"
+      "Baidu"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46417,7 +46681,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-23605",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46453,7 +46717,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-23496",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46489,7 +46753,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-21836",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46525,7 +46789,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-21825",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46561,7 +46825,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-21802",
     "vendors": [
-      "llama.cpp"
+      "ggml-org"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46584,7 +46848,10 @@
     "last_modified": "2024-08-29",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Nav2",
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-02-20",
     "safety_impact": "MEDIUM",
     "score": 8.1,
@@ -46596,7 +46863,8 @@
     "technical_impact": "total",
     "title": "CVE-2024-25199",
     "vendors": [
-      "Unknown"
+      "Open Navigation",
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46619,7 +46887,10 @@
     "last_modified": "2024-08-01",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Nav2",
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-02-20",
     "safety_impact": "MEDIUM",
     "score": 9.1,
@@ -46631,7 +46902,8 @@
     "technical_impact": "total",
     "title": "CVE-2024-25198",
     "vendors": [
-      "Unknown"
+      "Open Navigation",
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46654,7 +46926,10 @@
     "last_modified": "2024-10-29",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Nav2",
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-02-20",
     "safety_impact": "MEDIUM",
     "score": 6.5,
@@ -46666,7 +46941,8 @@
     "technical_impact": "partial",
     "title": "CVE-2024-25197",
     "vendors": [
-      "Unknown"
+      "Open Navigation",
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46689,7 +46965,10 @@
     "last_modified": "2024-08-15",
     "patch_available": true,
     "primary_domain": "Mobile Robot & AMR",
-    "products": [],
+    "products": [
+      "Nav2",
+      "Robot Operating System (ROS)"
+    ],
     "published": "2024-02-20",
     "safety_impact": "MEDIUM",
     "score": 3.3,
@@ -46701,7 +46980,8 @@
     "technical_impact": "partial",
     "title": "CVE-2024-25196",
     "vendors": [
-      "Unknown"
+      "Open Navigation",
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Analyzed",
     "vulnerability_class": [
@@ -46758,7 +47038,9 @@
     "last_modified": "2024-08-02",
     "patch_available": false,
     "primary_domain": "Robot Operating Systems & Middleware",
-    "products": [],
+    "products": [
+      "OpenDDS"
+    ],
     "published": "2024-02-11",
     "safety_impact": "MEDIUM",
     "score": 7.5,
@@ -46770,7 +47052,7 @@
     "technical_impact": "partial",
     "title": "CVE-2023-52427",
     "vendors": [
-      "Unknown"
+      "OpenDDS"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -46792,7 +47074,9 @@
     "last_modified": "2025-05-08",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2024-02-06",
     "safety_impact": "HIGH",
     "score": 4.2,
@@ -46804,7 +47088,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-24255",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -46826,7 +47110,9 @@
     "last_modified": "2025-06-05",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "PX4-Autopilot"
+    ],
     "published": "2024-02-06",
     "safety_impact": "MEDIUM",
     "score": 4.2,
@@ -46838,7 +47124,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-24254",
     "vendors": [
-      "Unknown"
+      "PX4"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -46860,7 +47146,9 @@
     "last_modified": "2025-05-15",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "Drone Scanner"
+    ],
     "published": "2024-02-06",
     "safety_impact": "MEDIUM",
     "score": 8.2,
@@ -46873,7 +47161,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-22520",
     "vendors": [
-      "Unknown"
+      "Dronetag"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -46895,7 +47183,9 @@
     "last_modified": "2025-06-05",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "OpenDroneID OSM"
+    ],
     "published": "2024-02-06",
     "safety_impact": "MEDIUM",
     "score": 8.2,
@@ -46908,7 +47198,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-22519",
     "vendors": [
-      "Unknown"
+      "Soren Friis"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -46967,7 +47257,7 @@
     "patch_available": false,
     "primary_domain": "Physical AI Infrastructure",
     "products": [
-      "paddlepaddle/paddle"
+      "PaddlePaddle"
     ],
     "published": "2024-01-20",
     "safety_impact": "LOW",
@@ -46980,7 +47270,7 @@
     "technical_impact": "total",
     "title": "Code Injection in paddlepaddle/paddle",
     "vendors": [
-      "paddlepaddle"
+      "Baidu"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -47038,7 +47328,9 @@
     "last_modified": "2025-04-17",
     "patch_available": false,
     "primary_domain": "Drone & Aerial Robotics",
-    "products": [],
+    "products": [
+      "EVO Nano Drone Firmware"
+    ],
     "published": "2024-01-06",
     "safety_impact": "HIGH",
     "score": 5.7,
@@ -47050,7 +47342,7 @@
     "technical_impact": "partial",
     "title": "CVE-2023-50121",
     "vendors": [
-      "Unknown"
+      "Autel Robotics"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -47086,7 +47378,7 @@
     "technical_impact": "partial",
     "title": "FPE in paddle.amin",
     "vendors": [
-      "PaddlePaddle"
+      "Baidu"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -47122,7 +47414,7 @@
     "technical_impact": "partial",
     "title": "FPE in paddle.linalg.matrix_rank",
     "vendors": [
-      "PaddlePaddle"
+      "Baidu"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
