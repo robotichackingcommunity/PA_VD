@@ -7954,7 +7954,7 @@
     ],
     "title": "CVE-2026-71647",
     "vendors": [
-      "Unknown"
+      "ZJU-FAST-Lab"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -13850,7 +13850,7 @@
     ],
     "title": "CVE-2026-38971",
     "vendors": [
-      "Ardupilot"
+      "ArduPilot"
     ],
     "vuln_status": "Modified",
     "vulnerability_class": [
@@ -13919,7 +13919,7 @@
     ],
     "title": "CVE-2026-38891",
     "vendors": [
-      "Unknown"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -17460,7 +17460,7 @@
     ],
     "title": "CVE-2024-51395",
     "vendors": [
-      "Ardupilot"
+      "ArduPilot"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -17496,7 +17496,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-51394",
     "vendors": [
-      "Ardupilot"
+      "ArduPilot"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -17528,7 +17528,7 @@
     ],
     "title": "CVE-2024-48519",
     "vendors": [
-      "Ardupilot"
+      "ArduPilot"
     ],
     "vuln_status": "Awaiting Analysis",
     "vulnerability_class": [
@@ -43946,7 +43946,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-37862",
     "vendors": [
-      "Open Robotic"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -44020,7 +44020,7 @@
     "technical_impact": "total",
     "title": "CVE-2024-37860",
     "vendors": [
-      "Open Robotic Operating System 2"
+      "Open Source Robotics Foundation (OSRF)"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
@@ -45585,7 +45585,7 @@
     "technical_impact": "partial",
     "title": "CVE-2024-33903",
     "vendors": [
-      "Unknown"
+      "carla-simulator"
     ],
     "vuln_status": "Deferred",
     "vulnerability_class": [
