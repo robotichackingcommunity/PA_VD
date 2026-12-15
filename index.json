@@ -1,5 +1,39 @@
 [
   {
+    "automatable": "no",
+    "cve_id": "CVE-2026-150227",
+    "cvss_version": "4.0",
+    "cwe": "CWE-494",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-150227.pavd.json",
+    "last_modified": "2026-12-14",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "OpenClaw"
+    ],
+    "published": "2026-12-14",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "OpenClaw before 2026.10.1 Arbitrary Code Execution via Homebrew Env Vars",
+    "vendors": [
+      "OpenClaw"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-494: Download of Code Without Integrity Check"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-150756",
     "cvss_version": "4.0",
     "cwe": "CWE-125",

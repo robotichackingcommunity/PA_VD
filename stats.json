@@ -6,29 +6,29 @@
     "Humanoid & Legged Robot": 24,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 88,
-    "Physical AI Infrastructure": 962,
+    "Physical AI Infrastructure": 963,
     "Robot Operating Systems & Middleware": 172,
     "Service & Companion Robot": 53
   },
   "exploitation": {
     "Unknown": 454,
     "active": 1,
-    "none": 714,
+    "none": 715,
     "poc": 175
   },
-  "generated_at": "2026-12-14T12:03:10Z",
+  "generated_at": "2026-12-15T12:03:07Z",
   "latest_changes": {
     "added": 1,
     "cves": {
       "added": [
-        "CVE-2026-150756"
+        "CVE-2026-150227"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
@@ -36,7 +36,7 @@
   },
   "patch_available": {
     "No": 287,
-    "Yes": 1057
+    "Yes": 1058
   },
   "primary_domains": {
     "Autonomous Vehicle AI": 3,
@@ -45,7 +45,7 @@
     "Humanoid & Legged Robot": 21,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 72,
-    "Physical AI Infrastructure": 962,
+    "Physical AI Infrastructure": 963,
     "Robot Operating Systems & Middleware": 135,
     "Service & Companion Robot": 50
   },
@@ -84,22 +84,22 @@
     "2026-09": 156,
     "2026-10": 52,
     "2026-11": 50,
-    "2026-12": 36
+    "2026-12": 37
   },
   "published_year": {
     "2024": 130,
     "2025": 166,
-    "2026": 1048
+    "2026": 1049
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 94,
     "LOW": 798,
-    "MEDIUM": 445
+    "MEDIUM": 446
   },
   "severity": {
     "CRITICAL": 152,
-    "HIGH": 632,
+    "HIGH": 633,
     "LOW": 113,
     "MEDIUM": 446,
     "UNKNOWN": 1
@@ -108,8 +108,8 @@
     "AI Model Layer": 54,
     "Perception Layer": 2,
     "Physical Layer": 16,
-    "Software & Cloud": 1338,
+    "Software & Cloud": 1339,
     "Wireless Layer": 72
   },
-  "total": 1344
+  "total": 1345
 }
