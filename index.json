@@ -1,5 +1,1069 @@
 [
   {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-92902",
+    "cvss_version": "4.0",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-92902.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Out-of-bounds Read, Integer Overflow or Wraparound vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers, Forced Integer Overflow.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read",
+      "CWE-190: Integer Overflow or Wraparound"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-92901",
+    "cvss_version": "4.0",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-92901.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Out-of-bounds Read vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-92900",
+    "cvss_version": "4.0",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-92900.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Out-of-bounds Read, Off-by-one Error vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read",
+      "CWE-193: Off-by-one Error"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-92898",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-92898.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-86599",
+    "cvss_version": "4.0",
+    "cwe": "CWE-682",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-86599.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Incorrect Calculation vulnerability in RTI Connext Professional (Core Libraries) allows Abuse Existing Functionality.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-682: Incorrect Calculation"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-86598",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-86598.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow, Integer Underflow (Wrap or Wraparound) vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow",
+      "CWE-191: Integer Underflow (Wrap or Wraparound)"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-84265",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-84265.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.2,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-84264",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-84264.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.2,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-84263",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-84263.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.2,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-84262",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-84262.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.3,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-84257",
+    "cvss_version": "4.0",
+    "cwe": "CWE-401",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-84257.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 6.8,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Missing Release of Memory after Effective Lifetime vulnerability in RTI Connext Professional (Security Plugins) allows Excessive Allocation.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-401: Missing Release of Memory after Effective Lifetime"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-77126",
+    "cvss_version": "4.0",
+    "cwe": "CWE-134",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-77126.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 10.0,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "Use of Externally-Controlled Format String vulnerability in RTI Connext Professional (Web Integration Service) allows Format String Injection.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-134: Use of Externally-Controlled Format String"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-67464",
+    "cvss_version": "3.1",
+    "cwe": "CWE-502",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-67464.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Isaac Sim"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "LOW",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2026-67464",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-502: Deserialization of Untrusted Data"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-47446",
+    "cvss_version": "3.1",
+    "cwe": "CWE-22",
+    "domains": [
+      "Embodied AI Agent",
+      "Humanoid & Legged Robot"
+    ],
+    "file_name": "CVE-2026-47446.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": false,
+    "primary_domain": "Embodied AI Agent",
+    "products": [
+      "Isaac-GR00T"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 3.3,
+    "severity": "LOW",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud",
+      "AI Model Layer"
+    ],
+    "technical_impact": "partial",
+    "title": "CVE-2026-47446",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-22: Improper Limitation of a Pathname to a Restricted Directory"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-30801",
+    "cvss_version": "4.0",
+    "cwe": "CWE-306",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-30801.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Missing Authentication for Critical Function vulnerability in RTI Connext Professional (Security Plugins) allows Identity Spoofing.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-306: Missing Authentication for Critical Functionality"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-30800",
+    "cvss_version": "4.0",
+    "cwe": "CWE-306",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-30800.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Missing Authentication for Critical Function vulnerability in RTI Connext Professional (Security Plugins) allows Identity Spoofing.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-306: Missing Authentication for Critical Functionality"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-24256",
+    "cvss_version": "3.1",
+    "cwe": "CWE-78",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-24256.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Isaac Sim"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "LOW",
+    "score": 7.0,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2026-24256",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-78: Improper Neutralization of Special Elements used in an OS Command"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-19850",
+    "cvss_version": "4.0",
+    "cwe": "CWE-835",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-19850.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Loop with Unreachable Exit Condition ('Infinite Loop') vulnerability in RTI Connext Professional (Core Libraries) allows Traffic Injection.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-835: Loop with Unreachable Exit Condition"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-19849",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-19849.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 5.8,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow, Unchecked Return Value vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow",
+      "CWE-252: Unchecked Return Value"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-19403",
+    "cvss_version": "4.0",
+    "cwe": "CWE-833",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-19403.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 5.7,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Deadlock vulnerability in RTI Connext Professional (Security Plugins) allows Forced Deadlock.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-833: Deadlock"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-18475",
+    "cvss_version": "4.0",
+    "cwe": "CWE-400",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-18475.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Uncontrolled Resource Consumption, Allocation of Resources Without Limits or Throttling vulnerability in RTI Connext Professional (Recording Service) allows Excessive Allocation, Sustained Client Engagement.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption",
+      "CWE-770: Allocation of Resources Without Limits or Throttling"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-18456",
+    "cvss_version": "4.0",
+    "cwe": "CWE-590",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-18456.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Free of Memory not on the Heap vulnerability in RTI Connext Professional (Distributed Logger) allows Abuse Existing Functionality.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-590: Free of Memory not on the Heap"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-18455",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-18455.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.3,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Security Plugins) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-151234",
+    "cvss_version": "4.0",
+    "cwe": "CWE-190",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-151234.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Eclipse Cyclone DDS"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.3,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Integer overflow in sequence<wstring> deserialization leads to heap out-of-bounds write",
+    "vendors": [
+      "Eclipse Foundation"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-190: Integer Overflow or Wraparound",
+      "CWE-787: Out-of-bounds Write"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-133315",
+    "cvss_version": "3.1",
+    "cwe": "CWE-502",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-133315.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Cosmos Framework"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2026-133315",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-502: Deserialization of Untrusted Data"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-133314",
+    "cvss_version": "3.1",
+    "cwe": "CWE-502",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-133314.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Cosmos Framework"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "LOW",
+    "score": 7.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2026-133314",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-502: Deserialization of Untrusted Data"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-133313",
+    "cvss_version": "3.1",
+    "cwe": "CWE-822",
+    "domains": [
+      "Embodied AI Agent",
+      "Humanoid & Legged Robot"
+    ],
+    "file_name": "CVE-2026-133313.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Embodied AI Agent",
+    "products": [
+      "Isaac-GR00T"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.1,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "CVE-2026-133313",
+    "vendors": [
+      "NVIDIA"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-822: Untrusted Pointer Dereference"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-128848",
+    "cvss_version": "4.0",
+    "cwe": "CWE-400",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-128848.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Uncontrolled Resource Consumption vulnerability in RTI Connext Professional (Routing Service) allows Sustained Client Engagement.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-128847",
+    "cvss_version": "4.0",
+    "cwe": "CWE-476",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-128847.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 6.8,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "NULL Pointer Dereference vulnerability in RTI Connext Professional (Core Libraries) allows Manipulating Writeable Configuration Files.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-476: NULL Pointer Dereference"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-127137",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-127137.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 8.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Heap-based Buffer Overflow vulnerability in RTI Connext Professional (Core Libraries) allows Overflow Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-115235",
+    "cvss_version": "4.0",
+    "cwe": "CWE-126",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-115235.pavd.json",
+    "last_modified": "2026-12-15",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Connext Professional"
+    ],
+    "published": "2026-12-15",
+    "safety_impact": "MEDIUM",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Buffer Over-read, Improper Validation of Array Index vulnerability in RTI Connext Professional (Core Libraries) allows Overread Buffers.",
+    "vendors": [
+      "Real-Time Innovations (RTI)"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-126: Buffer Over-read",
+      "CWE-129: Improper Validation of Array Index"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "automatable": "no",
     "cve_id": "CVE-2026-150227",
     "cvss_version": "4.0",
