@@ -7,58 +7,28 @@
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 88,
     "Physical AI Infrastructure": 967,
-    "Robot Operating Systems & Middleware": 197,
+    "Robot Operating Systems & Middleware": 198,
     "Service & Companion Robot": 53
   },
   "exploitation": {
-    "Unknown": 454,
+    "Unknown": 455,
     "active": 1,
     "none": 746,
     "poc": 175
   },
-  "generated_at": "2026-12-16T12:03:11Z",
+  "generated_at": "2026-12-17T12:03:07Z",
   "latest_changes": {
-    "added": 31,
+    "added": 1,
     "cves": {
       "added": [
-        "CVE-2026-115235",
-        "CVE-2026-127137",
-        "CVE-2026-128847",
-        "CVE-2026-128848",
-        "CVE-2026-133313",
-        "CVE-2026-133314",
-        "CVE-2026-133315",
-        "CVE-2026-151234",
-        "CVE-2026-18455",
-        "CVE-2026-18456",
-        "CVE-2026-18475",
-        "CVE-2026-19403",
-        "CVE-2026-19849",
-        "CVE-2026-19850",
-        "CVE-2026-24256",
-        "CVE-2026-30800",
-        "CVE-2026-30801",
-        "CVE-2026-47446",
-        "CVE-2026-67464",
-        "CVE-2026-77126",
-        "CVE-2026-84257",
-        "CVE-2026-84262",
-        "CVE-2026-84263",
-        "CVE-2026-84264",
-        "CVE-2026-84265",
-        "CVE-2026-86598",
-        "CVE-2026-86599",
-        "CVE-2026-92898",
-        "CVE-2026-92900",
-        "CVE-2026-92901",
-        "CVE-2026-92902"
+        "CVE-2026-151433"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
@@ -66,7 +36,7 @@
   },
   "patch_available": {
     "No": 288,
-    "Yes": 1088
+    "Yes": 1089
   },
   "primary_domains": {
     "Autonomous Vehicle AI": 3,
@@ -76,7 +46,7 @@
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 72,
     "Physical AI Infrastructure": 967,
-    "Robot Operating Systems & Middleware": 160,
+    "Robot Operating Systems & Middleware": 161,
     "Service & Companion Robot": 50
   },
   "published_month": {
@@ -114,22 +84,22 @@
     "2026-09": 156,
     "2026-10": 52,
     "2026-11": 50,
-    "2026-12": 68
+    "2026-12": 69
   },
   "published_year": {
     "2024": 130,
     "2025": 166,
-    "2026": 1080
+    "2026": 1081
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 94,
     "LOW": 801,
-    "MEDIUM": 474
+    "MEDIUM": 475
   },
   "severity": {
     "CRITICAL": 154,
-    "HIGH": 654,
+    "HIGH": 655,
     "LOW": 114,
     "MEDIUM": 453,
     "UNKNOWN": 1
@@ -138,8 +108,8 @@
     "AI Model Layer": 55,
     "Perception Layer": 2,
     "Physical Layer": 16,
-    "Software & Cloud": 1370,
+    "Software & Cloud": 1371,
     "Wireless Layer": 72
   },
-  "total": 1376
+  "total": 1377
 }

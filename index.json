@@ -1,5 +1,37 @@
 [
   {
+    "cve_id": "CVE-2026-151433",
+    "cvss_version": "4.0",
+    "cwe": "CWE-770",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-151433.pavd.json",
+    "last_modified": "2026-12-16",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Eclipse Cyclone DDS (cyclonedds-cxx)"
+    ],
+    "published": "2026-12-16",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "CVE-2026-151433",
+    "vendors": [
+      "Eclipse Foundation"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-770: Allocation of Resources Without Limits or Throttling",
+      "CWE-1284: Improper Validation of Specified Quantity in Input"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "automatable": "yes",
     "cve_id": "CVE-2026-92902",
     "cvss_version": "4.0",
