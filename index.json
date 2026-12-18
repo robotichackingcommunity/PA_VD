@@ -1,5 +1,36 @@
 [
   {
+    "cve_id": "CVE-2026-116716",
+    "cvss_version": "3.1",
+    "cwe": "CWE-862",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-116716.pavd.json",
+    "last_modified": "2026-12-17",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Azure AI Foundry"
+    ],
+    "published": "2026-12-17",
+    "safety_impact": "LOW",
+    "score": 8.6,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "Azure AI Foundry Information Disclosure Vulnerability",
+    "vendors": [
+      "Microsoft"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-862: Missing Authorization"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-151433",
     "cvss_version": "4.0",
     "cwe": "CWE-770",
