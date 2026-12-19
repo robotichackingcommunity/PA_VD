@@ -1,5 +1,36 @@
 [
   {
+    "cve_id": "CVE-2026-155920",
+    "cvss_version": "4.0",
+    "cwe": "CWE-1284",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-155920.pavd.json",
+    "last_modified": "2026-12-18",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2026-12-18",
+    "safety_impact": "LOW",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "llama.cpp b12658 through b13467 Out-of-Bounds Read/Write via ggml-rpc Zero-Stride Tensor",
+    "vendors": [
+      "ggml-org"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-1284: Improper Validation of Specified Quantity in Input"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-116716",
     "cvss_version": "3.1",
     "cwe": "CWE-862",
