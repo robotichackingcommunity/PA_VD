@@ -1,51 +1,56 @@
 {
   "domains": {
     "Autonomous Vehicle AI": 3,
-    "Drone & Aerial Robotics": 85,
+    "Drone & Aerial Robotics": 90,
     "Embodied AI Agent": 8,
     "Humanoid & Legged Robot": 26,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 88,
-    "Physical AI Infrastructure": 969,
+    "Physical AI Infrastructure": 970,
     "Robot Operating Systems & Middleware": 198,
     "Service & Companion Robot": 53
   },
   "exploitation": {
-    "Unknown": 457,
+    "Unknown": 463,
     "active": 1,
     "none": 746,
     "poc": 175
   },
-  "generated_at": "2026-12-20T12:03:05Z",
+  "generated_at": "2026-12-21T12:03:06Z",
   "latest_changes": {
-    "added": 1,
+    "added": 6,
     "cves": {
       "added": [
-        "CVE-2026-155920"
+        "CVE-2026-155994",
+        "CVE-2026-155995",
+        "CVE-2026-155996",
+        "CVE-2026-155997",
+        "CVE-2026-155998",
+        "CVE-2026-91977"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
     "surfaces_changed": 0
   },
   "patch_available": {
-    "No": 288,
-    "Yes": 1091
+    "No": 289,
+    "Yes": 1096
   },
   "primary_domains": {
     "Autonomous Vehicle AI": 3,
-    "Drone & Aerial Robotics": 85,
+    "Drone & Aerial Robotics": 90,
     "Embodied AI Agent": 7,
     "Humanoid & Legged Robot": 21,
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 72,
-    "Physical AI Infrastructure": 969,
+    "Physical AI Infrastructure": 970,
     "Robot Operating Systems & Middleware": 161,
     "Service & Companion Robot": 50
   },
@@ -84,32 +89,32 @@
     "2026-09": 156,
     "2026-10": 52,
     "2026-11": 50,
-    "2026-12": 71
+    "2026-12": 77
   },
   "published_year": {
     "2024": 130,
     "2025": 166,
-    "2026": 1083
+    "2026": 1089
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 94,
-    "LOW": 803,
-    "MEDIUM": 475
+    "LOW": 808,
+    "MEDIUM": 476
   },
   "severity": {
     "CRITICAL": 155,
-    "HIGH": 656,
-    "LOW": 114,
-    "MEDIUM": 453,
+    "HIGH": 657,
+    "LOW": 116,
+    "MEDIUM": 456,
     "UNKNOWN": 1
   },
   "surfaces": {
     "AI Model Layer": 55,
     "Perception Layer": 2,
     "Physical Layer": 16,
-    "Software & Cloud": 1373,
-    "Wireless Layer": 72
+    "Software & Cloud": 1379,
+    "Wireless Layer": 73
   },
-  "total": 1379
+  "total": 1385
 }
