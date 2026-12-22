@@ -1,5 +1,38 @@
 [
   {
+    "cve_id": "CVE-2026-89291",
+    "cvss_version": "4.0",
+    "cwe": "CWE-606",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "epss": 0.00432,
+    "epss_percentile": 0.39091,
+    "file_name": "CVE-2026-89291.pavd.json",
+    "last_modified": "2026-12-20",
+    "patch_available": false,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Eclipse iceoryx™"
+    ],
+    "published": "2026-12-20",
+    "safety_impact": "MEDIUM",
+    "score": 6.0,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "CVE-2026-89291",
+    "vendors": [
+      "Eclipse Foundation"
+    ],
+    "vuln_status": "Deferred",
+    "vulnerability_class": [
+      "CWE-606: Unchecked Input for Loop Condition"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-155998",
     "cvss_version": "4.0",
     "cwe": "CWE-306",
@@ -157,6 +190,39 @@
     "vulnerability_class": [
       "CWE-94: Improper Control of Generation of Code",
       "CWE-74: Improper Neutralization of Special Elements in Output Used by a Downstream Component"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-154918",
+    "cvss_version": "4.0",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "epss": 0.0045,
+    "epss_percentile": 0.40672,
+    "file_name": "CVE-2026-154918.pavd.json",
+    "last_modified": "2026-12-20",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Eclipse iceoryx™"
+    ],
+    "published": "2026-12-20",
+    "safety_impact": "MEDIUM",
+    "score": 8.8,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "CVE-2026-154918",
+    "vendors": [
+      "Eclipse Foundation"
+    ],
+    "vuln_status": "Deferred",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read"
     ],
     "vulnerability_class_source": "cve"
   },

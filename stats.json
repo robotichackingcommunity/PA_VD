@@ -7,41 +7,37 @@
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 88,
     "Physical AI Infrastructure": 970,
-    "Robot Operating Systems & Middleware": 198,
+    "Robot Operating Systems & Middleware": 200,
     "Service & Companion Robot": 53
   },
   "exploitation": {
-    "Unknown": 463,
+    "Unknown": 465,
     "active": 1,
     "none": 746,
     "poc": 175
   },
-  "generated_at": "2026-12-21T12:03:06Z",
+  "generated_at": "2026-12-22T12:03:07Z",
   "latest_changes": {
-    "added": 6,
+    "added": 2,
     "cves": {
       "added": [
-        "CVE-2026-155994",
-        "CVE-2026-155995",
-        "CVE-2026-155996",
-        "CVE-2026-155997",
-        "CVE-2026-155998",
-        "CVE-2026-91977"
+        "CVE-2026-154918",
+        "CVE-2026-89291"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
     "surfaces_changed": 0
   },
   "patch_available": {
-    "No": 289,
-    "Yes": 1096
+    "No": 290,
+    "Yes": 1097
   },
   "primary_domains": {
     "Autonomous Vehicle AI": 3,
@@ -51,7 +47,7 @@
     "Industrial Robot": 11,
     "Mobile Robot & AMR": 72,
     "Physical AI Infrastructure": 970,
-    "Robot Operating Systems & Middleware": 161,
+    "Robot Operating Systems & Middleware": 163,
     "Service & Companion Robot": 50
   },
   "published_month": {
@@ -89,32 +85,32 @@
     "2026-09": 156,
     "2026-10": 52,
     "2026-11": 50,
-    "2026-12": 77
+    "2026-12": 79
   },
   "published_year": {
     "2024": 130,
     "2025": 166,
-    "2026": 1089
+    "2026": 1091
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 94,
     "LOW": 808,
-    "MEDIUM": 476
+    "MEDIUM": 478
   },
   "severity": {
     "CRITICAL": 155,
-    "HIGH": 657,
+    "HIGH": 658,
     "LOW": 116,
-    "MEDIUM": 456,
+    "MEDIUM": 457,
     "UNKNOWN": 1
   },
   "surfaces": {
     "AI Model Layer": 55,
     "Perception Layer": 2,
     "Physical Layer": 16,
-    "Software & Cloud": 1379,
+    "Software & Cloud": 1381,
     "Wireless Layer": 73
   },
-  "total": 1385
+  "total": 1387
 }
