@@ -1,5 +1,115 @@
 [
   {
+    "automatable": "no",
+    "cve_id": "CVE-2026-156903",
+    "cvss_version": "4.0",
+    "cwe": "CWE-78",
+    "domains": [
+      "Service & Companion Robot"
+    ],
+    "file_name": "CVE-2026-156903.pavd.json",
+    "last_modified": "2026-12-22",
+    "patch_available": false,
+    "primary_domain": "Service & Companion Robot",
+    "products": [
+      "S5 Robot Vacuum"
+    ],
+    "published": "2026-12-22",
+    "safety_impact": "MEDIUM",
+    "score": 8.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Physical Layer",
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "Qihoo 360 S5 Robot Vacuum USB Update Routine watchDoge os command injection",
+    "vendors": [
+      "Qihoo 360"
+    ],
+    "vuln_status": "Deferred",
+    "vulnerability_class": [
+      "CWE-78: Improper Neutralization of Special Elements used in an OS Command",
+      "CWE-77: Improper Neutralization of Special Elements used in a Command"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-156830",
+    "cvss_version": "4.0",
+    "cwe": "CWE-863",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00309,
+    "epss_percentile": 0.25212,
+    "file_name": "CVE-2026-156830.pavd.json",
+    "last_modified": "2026-12-22",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "fastmcp"
+    ],
+    "published": "2026-12-22",
+    "safety_impact": "LOW",
+    "score": 2.1,
+    "severity": "LOW",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "PrefectHQ fastmcp Function Component Metadata function_tool.py from_function authorization",
+    "vendors": [
+      "PrefectHQ"
+    ],
+    "vuln_status": "Deferred",
+    "vulnerability_class": [
+      "CWE-863: Incorrect Authorization",
+      "CWE-285: Improper Authorization"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-156373",
+    "cvss_version": "4.0",
+    "cwe": "CWE-863",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00396,
+    "epss_percentile": 0.35644,
+    "file_name": "CVE-2026-156373.pavd.json",
+    "last_modified": "2026-12-22",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Hermes Agent"
+    ],
+    "published": "2026-12-21",
+    "safety_impact": "LOW",
+    "score": 2.1,
+    "severity": "LOW",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "NousResearch Hermes Agent Terminal Approval Gate patterns.py authorization",
+    "vendors": [
+      "NousResearch"
+    ],
+    "vuln_status": "Deferred",
+    "vulnerability_class": [
+      "CWE-863: Incorrect Authorization",
+      "CWE-285: Improper Authorization"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-89291",
     "cvss_version": "4.0",
     "cwe": "CWE-606",
