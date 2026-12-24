@@ -1,5 +1,186 @@
 [
   {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-158483",
+    "cvss_version": "4.0",
+    "cwe": "CWE-1284",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00555,
+    "epss_percentile": 0.47882,
+    "file_name": "CVE-2026-158483.pavd.json",
+    "last_modified": "2026-12-23",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2026-12-23",
+    "safety_impact": "LOW",
+    "score": 8.8,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "llama.cpp through b13638 Heap Out-of-Bounds Read/Write via ggml-rpc Tensor Stride",
+    "vendors": [
+      "ggml-org"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-1284: Improper Validation of Specified Quantity in Input"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-155260",
+    "cvss_version": "4.0",
+    "cwe": "CWE-400",
+    "domains": [
+      "Service & Companion Robot"
+    ],
+    "file_name": "CVE-2026-155260.pavd.json",
+    "last_modified": "2026-12-23",
+    "patch_available": true,
+    "primary_domain": "Service & Companion Robot",
+    "products": [
+      "Tapo RV20 Max",
+      "Tapo RV20 Max Plus",
+      "Tapo RV30 Max",
+      "Tapo RV30 Max Plus"
+    ],
+    "published": "2026-12-23",
+    "safety_impact": "LOW",
+    "score": 7.1,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Unauthenticated Denial of Service Due to Firmware Upload Resource Exhaustion in Multiple Tapo Vacuum Robots",
+    "vendors": [
+      "TP-Link Systems Inc."
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-155259",
+    "cvss_version": "4.0",
+    "cwe": "CWE-476",
+    "domains": [
+      "Service & Companion Robot"
+    ],
+    "file_name": "CVE-2026-155259.pavd.json",
+    "last_modified": "2026-12-23",
+    "patch_available": true,
+    "primary_domain": "Service & Companion Robot",
+    "products": [
+      "Tapo RV20 Max",
+      "Tapo RV20 Max Plus",
+      "Tapo RV30 Max",
+      "Tapo RV30 Max Plus"
+    ],
+    "published": "2026-12-23",
+    "safety_impact": "LOW",
+    "score": 7.1,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Unauthenticated Denial of Service Due to Improper Request Parameter Handling in Multiple Tapo Robot Vacuums",
+    "vendors": [
+      "TP-Link Systems Inc."
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-476: NULL Pointer Dereference"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-155258",
+    "cvss_version": "4.0",
+    "cwe": "CWE-78",
+    "domains": [
+      "Service & Companion Robot"
+    ],
+    "file_name": "CVE-2026-155258.pavd.json",
+    "last_modified": "2026-12-23",
+    "patch_available": true,
+    "primary_domain": "Service & Companion Robot",
+    "products": [
+      "Tapo RV20 Max",
+      "Tapo RV20 Max Plus",
+      "Tapo RV30 Max",
+      "Tapo RV30 Max Plus"
+    ],
+    "published": "2026-12-23",
+    "safety_impact": "MEDIUM",
+    "score": 8.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "Authenticated Command Injection via Voice Package Configuration in Multiple Tapo Vacuum Robots",
+    "vendors": [
+      "TP-Link Systems Inc."
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-78: Improper Neutralization of Special Elements used in an OS Command"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-15225",
+    "cvss_version": "3.0",
+    "cwe": "CWE-22",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-15225.pavd.json",
+    "last_modified": "2026-12-23",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Transformers"
+    ],
+    "published": "2026-12-23",
+    "safety_impact": "LOW",
+    "score": 2.5,
+    "severity": "LOW",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Path Traversal in huggingface/transformers",
+    "vendors": [
+      "Hugging Face"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-22: Improper Limitation of a Pathname to a Restricted Directory"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "automatable": "no",
     "cve_id": "CVE-2026-156903",
     "cvss_version": "4.0",
