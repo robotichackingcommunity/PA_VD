@@ -1,7 +1,7 @@
 {
   "domains": {
     "Autonomous Vehicle AI": 3,
-    "Drone & Aerial Robotics": 90,
+    "Drone & Aerial Robotics": 91,
     "Embodied AI Agent": 8,
     "Humanoid & Legged Robot": 26,
     "Industrial Robot": 11,
@@ -11,28 +11,24 @@
     "Service & Companion Robot": 57
   },
   "exploitation": {
-    "Unknown": 465,
+    "Unknown": 466,
     "active": 1,
     "none": 750,
     "poc": 179
   },
-  "generated_at": "2026-12-25T12:03:09Z",
+  "generated_at": "2026-12-26T12:03:10Z",
   "latest_changes": {
-    "added": 5,
+    "added": 1,
     "cves": {
       "added": [
-        "CVE-2026-15225",
-        "CVE-2026-155258",
-        "CVE-2026-155259",
-        "CVE-2026-155260",
-        "CVE-2026-158483"
+        "CVE-2026-159357"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
@@ -40,11 +36,11 @@
   },
   "patch_available": {
     "No": 293,
-    "Yes": 1102
+    "Yes": 1103
   },
   "primary_domains": {
     "Autonomous Vehicle AI": 3,
-    "Drone & Aerial Robotics": 90,
+    "Drone & Aerial Robotics": 91,
     "Embodied AI Agent": 7,
     "Humanoid & Legged Robot": 21,
     "Industrial Robot": 11,
@@ -88,32 +84,32 @@
     "2026-09": 156,
     "2026-10": 52,
     "2026-11": 50,
-    "2026-12": 87
+    "2026-12": 88
   },
   "published_year": {
     "2024": 130,
     "2025": 166,
-    "2026": 1099
+    "2026": 1100
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 94,
-    "LOW": 814,
+    "LOW": 815,
     "MEDIUM": 480
   },
   "severity": {
     "CRITICAL": 155,
     "HIGH": 663,
     "LOW": 119,
-    "MEDIUM": 457,
+    "MEDIUM": 458,
     "UNKNOWN": 1
   },
   "surfaces": {
     "AI Model Layer": 55,
     "Perception Layer": 2,
     "Physical Layer": 17,
-    "Software & Cloud": 1389,
+    "Software & Cloud": 1390,
     "Wireless Layer": 73
   },
-  "total": 1395
+  "total": 1396
 }

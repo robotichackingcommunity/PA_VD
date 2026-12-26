@@ -1,5 +1,39 @@
 [
   {
+    "cve_id": "CVE-2026-159357",
+    "cvss_version": "4.0",
+    "cwe": "CWE-200",
+    "domains": [
+      "Drone & Aerial Robotics"
+    ],
+    "epss": 0.00637,
+    "epss_percentile": 0.52217,
+    "file_name": "CVE-2026-159357.pavd.json",
+    "last_modified": "2026-12-25",
+    "patch_available": true,
+    "primary_domain": "Drone & Aerial Robotics",
+    "products": [
+      "ExpressLRS-Configurator"
+    ],
+    "published": "2026-12-25",
+    "safety_impact": "LOW",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "ExpressLRS ExpressLRS-Configurator Local GraphQL API Server LogFile.resolver.ts logFile information disclosure",
+    "vendors": [
+      "ExpressLRS"
+    ],
+    "vuln_status": "Deferred",
+    "vulnerability_class": [
+      "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor",
+      "CWE-284: Improper Access Control"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "automatable": "yes",
     "cve_id": "CVE-2026-158483",
     "cvss_version": "4.0",
