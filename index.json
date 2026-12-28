@@ -1,5 +1,39 @@
 [
   {
+    "cve_id": "CVE-2026-160148",
+    "cvss_version": "4.0",
+    "cwe": "CWE-197",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "epss": 0.00143,
+    "epss_percentile": 0.03465,
+    "file_name": "CVE-2026-160148.pavd.json",
+    "last_modified": "2026-12-27",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "llama.cpp"
+    ],
+    "published": "2026-12-27",
+    "safety_impact": "LOW",
+    "score": 1.9,
+    "severity": "LOW",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "ggml-org llama.cpp llama-model-loader.cpp get_arr numeric truncation error",
+    "vendors": [
+      "ggml-org"
+    ],
+    "vuln_status": "Awaiting Analysis",
+    "vulnerability_class": [
+      "CWE-197: Numeric Truncation Error",
+      "CWE-189: Numeric Errors"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-159357",
     "cvss_version": "4.0",
     "cwe": "CWE-200",
