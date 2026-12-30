@@ -1,5 +1,243 @@
 [
   {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-162077",
+    "cvss_version": "4.0",
+    "cwe": "CWE-345",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-162077.pavd.json",
+    "last_modified": "2026-12-29",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "rasa"
+    ],
+    "published": "2026-12-29",
+    "safety_impact": "LOW",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Rasa through 3.6.21 Missing Webhook Origin Verification in Channel Connectors",
+    "vendors": [
+      "RasaHQ"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-345: Insufficient Verification of Data Authenticity"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-162076",
+    "cvss_version": "4.0",
+    "cwe": "CWE-22",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-162076.pavd.json",
+    "last_modified": "2026-12-29",
+    "patch_available": false,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "rasa"
+    ],
+    "published": "2026-12-29",
+    "safety_impact": "LOW",
+    "score": 9.2,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "Rasa through 3.6.21 Path Traversal via Model Server filename Header",
+    "vendors": [
+      "RasaHQ"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-22: Improper Limitation of a Pathname to a Restricted Directory"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-161962",
+    "cvss_version": "3.1",
+    "cwe": "CWE-787",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-161962.pavd.json",
+    "last_modified": "2026-12-29",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-29",
+    "safety_impact": "MEDIUM",
+    "score": 7.2,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "eProsima Fast DDS: Buffer overflow via unchecked key_len in AESGCMGMAC CryptoToken deserialization",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-787: Out-of-bounds Write"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-161555",
+    "cvss_version": "4.0",
+    "cwe": "CWE-862",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-161555.pavd.json",
+    "last_modified": "2026-12-29",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "OpenClaw"
+    ],
+    "published": "2026-12-29",
+    "safety_impact": "LOW",
+    "score": 8.6,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "OpenClaw through 2026.12.23 Sandbox Escape via OpenShell Mirror File Tools",
+    "vendors": [
+      "OpenClaw"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-862: Missing Authorization"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-161554",
+    "cvss_version": "4.0",
+    "cwe": "CWE-59",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-161554.pavd.json",
+    "last_modified": "2026-12-29",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "OpenClaw"
+    ],
+    "published": "2026-12-29",
+    "safety_impact": "LOW",
+    "score": 6.8,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "OpenClaw through 2026.12.23 Sandbox Read Policy Bypass via Codex fs/copy Symlink",
+    "vendors": [
+      "OpenClaw"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-59: Improper Link Resolution Before File Access"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-161322",
+    "cvss_version": "3.1",
+    "cwe": "CWE-400",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-161322.pavd.json",
+    "last_modified": "2026-12-29",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-29",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "eProsima Fast DDS: StatefulReader CPU exhaustion via crafted RTPS DATA and HEARTBEAT sequence numbers",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption",
+      "CWE-407: Inefficient Algorithmic Complexity",
+      "CWE-606: Unchecked Input for Loop Condition",
+      "CWE-834: Excessive Iteration"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-161321",
+    "cvss_version": "4.0",
+    "cwe": "CWE-617",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-161321.pavd.json",
+    "last_modified": "2026-12-29",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-29",
+    "safety_impact": "MEDIUM",
+    "score": 9.2,
+    "severity": "CRITICAL",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: assertion failure in `SequenceNumber_t::operator+` when processing HEARTBEAT with `lastSN.high = INT32_MAX` — all readers crash simultaneously",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-617: Reachable Assertion"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-160148",
     "cvss_version": "4.0",
     "cwe": "CWE-197",
