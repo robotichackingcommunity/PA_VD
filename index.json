@@ -1,5 +1,435 @@
 [
   {
+    "cve_id": "CVE-2026-162728",
+    "cvss_version": "3.1",
+    "cwe": "CWE-248",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162728.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: Pre-authentication remote DoS in DDS-Security PKI-DH handshake via empty-Subject certificate",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-248: Uncaught Exception",
+      "CWE-754: Improper Check for Unusual or Exceptional Conditions"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-162649",
+    "cvss_version": "3.1",
+    "cwe": "CWE-400",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162649.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: WriterProxy CPU exhaustion via crafted RTPS GAP sequence range",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption",
+      "CWE-834: Excessive Iteration"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-162648",
+    "cvss_version": "3.1",
+    "cwe": "CWE-400",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162648.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "eProsima Fast DDS: Unauthenticated remote DoS via unbounded TCP-connection thread/FD spawning in the TCP transport",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-400: Uncontrolled Resource Consumption"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-162647",
+    "cvss_version": "3.1",
+    "cwe": "CWE-290",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162647.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: RTCP BIND locator spoofing in the TCP transport causes persistent DoS of legitimate peers",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-290: Authentication Bypass by Spoofing",
+      "CWE-345: Insufficient Verification of Data Authenticity"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-162646",
+    "cvss_version": "3.1",
+    "cwe": "CWE-345",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162646.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: DDS-Security SRTPS CryptoHeader validation bypass due to missing transform identifier checks",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-345: Insufficient Verification of Data Authenticity"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-162645",
+    "cvss_version": "4.0",
+    "cwe": "CWE-125",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162645.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "eProsima Fast DDS: AES-GCM-GMAC protected length can cause heap out-of-bounds decryption",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-125: Out-of-bounds Read",
+      "CWE-190: Integer Overflow or Wraparound",
+      "CWE-787: Out-of-bounds Write"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-162644",
+    "cvss_version": "4.0",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162644.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: Heap-Buffer-Overflow (Write) in CacheChange_t::setFragmentSize() via DATA_FRAG Reassembly Sizing",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow",
+      "CWE-787: Out-of-bounds Write"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-162638",
+    "cvss_version": "3.1",
+    "cwe": "CWE-362",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162638.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 7.5,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: DDS-Security AES-GCM-GMAC race causes heap use-after-free during protected RTPS processing",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-362: Concurrent Execution using Shared Resource with Improper Synchronization",
+      "CWE-416: Use After Free"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-162631",
+    "cvss_version": "3.1",
+    "cwe": "CWE-121",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162631.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "total",
+    "title": "eProsima Fast DDS: Potential Remote Code Execution: stack buffer overflow in `EDPStatic::fromProperty` via a manipulated SPDP DATA(p) when Static Endpoint Discovery is enabled",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-121: Stack-based Buffer Overflow",
+      "CWE-191: Integer Underflow (Wrap or Wraparound)",
+      "CWE-787: Out-of-bounds Write"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-162630",
+    "cvss_version": "3.1",
+    "cwe": "CWE-122",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162630.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 8.2,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast-DDS: Heap Buffer Overflow in StatelessReader DATA_FRAG Reuse Path (Incomplete Fix of CVE-2025-62799)",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-122: Heap-based Buffer Overflow",
+      "CWE-787: Out-of-bounds Write"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "cve_id": "CVE-2026-162629",
+    "cvss_version": "4.0",
+    "cwe": "CWE-617",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162629.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 8.7,
+    "severity": "HIGH",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "title": "eProsima Fast DDS: assertion failure in `StatelessReader::change_received` when receiving DATA from unmatched writer with EXCLUSIVE_OWNERSHIP_QOS",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-617: Reachable Assertion"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "yes",
+    "cve_id": "CVE-2026-162622",
+    "cvss_version": "3.1",
+    "cwe": "CWE-200",
+    "domains": [
+      "Robot Operating Systems & Middleware"
+    ],
+    "file_name": "CVE-2026-162622.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Robot Operating Systems & Middleware",
+    "products": [
+      "Fast-DDS"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "MEDIUM",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "ssvc_exploitation": "poc",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "eProsima Fast DDS: Pre-auth stale memory disclosure in Fast-DDS via fragmentSize=0 DATA_FRAG",
+    "vendors": [
+      "eProsima"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor",
+      "CWE-226: Sensitive Information in Resource Not Removed Before Reuse",
+      "CWE-908: Use of Uninitialized Resource"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
+    "automatable": "no",
+    "cve_id": "CVE-2026-162417",
+    "cvss_version": "3.1",
+    "cwe": "CWE-184",
+    "domains": [
+      "Physical AI Infrastructure"
+    ],
+    "file_name": "CVE-2026-162417.pavd.json",
+    "last_modified": "2026-12-30",
+    "patch_available": true,
+    "primary_domain": "Physical AI Infrastructure",
+    "products": [
+      "Hermes Agent"
+    ],
+    "published": "2026-12-30",
+    "safety_impact": "LOW",
+    "score": 7.7,
+    "severity": "HIGH",
+    "ssvc_exploitation": "none",
+    "surfaces": [
+      "Software & Cloud"
+    ],
+    "technical_impact": "partial",
+    "title": "Hermes Agent cloud metadata filter bypass via NAT64 and 6to4 addresses",
+    "vendors": [
+      "NousResearch"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-184: Incomplete List of Disallowed Inputs"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "automatable": "yes",
     "cve_id": "CVE-2026-162077",
     "cvss_version": "4.0",
