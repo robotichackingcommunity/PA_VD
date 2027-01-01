@@ -45,17 +45,17 @@ Each record in [`CVE-json/`](./CVE-json) is a single vulnerability, structured i
 ### Current Coverage
 
 <!-- stats:start -->
-_Auto-generated on 2026-12-31, do not edit by hand._
+_Auto-generated on 2027-01-01, do not edit by hand._
 
-- **1417** vulnerability records (see [`index.json`](./index.json) for the lightweight index, [`stats.json`](./stats.json) for all counts)
-- **Severity:** HIGH (675) · MEDIUM (462) · CRITICAL (159) · LOW (120) · UNKNOWN (1)
-- **Physical AI domains (a record may belong to several):** Physical AI Infrastructure (980) · Robot Operating Systems & Middleware (215) · Drone & Aerial Robotics (91) · Mobile Robot & AMR (88) · Service & Companion Robot (57) · Humanoid & Legged Robot (26) · Industrial Robot (11) · Embodied AI Agent (8) · Autonomous Vehicle AI (3)
-- **Attack surfaces (where the flaw is reached):** Software & Cloud (1411) · Wireless Layer (73) · AI Model Layer (55) · Physical Layer (17) · Perception Layer (2)
-- **Exploitation (CISA SSVC):** none (756) · Unknown (476) · poc (184) · active (1)
-- **Safety impact:** LOW (821) · MEDIUM (495) · HIGH (94) · CRITICAL (7)
-- **Patch availability evidence:** Confirmed (1121) · Not Specified (296)
-- **Published per year:** 2024 (130) · 2025 (166) · 2026 (1121)
-- **Latest update (2026-12-31):** 13 added · 0 Physical AI domains changed · 0 attack surfaces changed · 0 removed (CVE REJECTED) · 0 removed (no longer Physical AI) (see [`CHANGELOG.md`](./CHANGELOG.md))
+- **1418** vulnerability records (see [`index.json`](./index.json) for the lightweight index, [`stats.json`](./stats.json) for all counts)
+- **Severity:** HIGH (675) · MEDIUM (463) · CRITICAL (159) · LOW (120) · UNKNOWN (1)
+- **Physical AI domains (a record may belong to several):** Physical AI Infrastructure (980) · Robot Operating Systems & Middleware (215) · Drone & Aerial Robotics (92) · Mobile Robot & AMR (88) · Service & Companion Robot (57) · Humanoid & Legged Robot (26) · Industrial Robot (11) · Embodied AI Agent (8) · Autonomous Vehicle AI (3)
+- **Attack surfaces (where the flaw is reached):** Software & Cloud (1412) · Wireless Layer (74) · AI Model Layer (55) · Physical Layer (17) · Perception Layer (2)
+- **Exploitation (CISA SSVC):** none (756) · Unknown (477) · poc (184) · active (1)
+- **Safety impact:** LOW (821) · MEDIUM (496) · HIGH (94) · CRITICAL (7)
+- **Patch availability evidence:** Confirmed (1122) · Not Specified (296)
+- **Published per year:** 2024 (130) · 2025 (166) · 2026 (1122)
+- **Latest update (2027-01-01):** 1 added · 0 Physical AI domains changed · 0 attack surfaces changed · 0 removed (CVE REJECTED) · 0 removed (no longer Physical AI) (see [`CHANGELOG.md`](./CHANGELOG.md))
 <!-- stats:end -->
 
 Every record carries its Physical AI `domains` (what kind of physical system is affected), and each domain its `attack_surfaces` (where in the stack the flaw is reached), so risk can be sliced for supply-chain and SBOM triage, not just "which robot is affected". The numbers above are regenerated from `CVE-json/` on every update; `stats.json` holds the full breakdown, including counts by publication year and month.

@@ -1,7 +1,7 @@
 {
   "domains": {
     "Autonomous Vehicle AI": 3,
-    "Drone & Aerial Robotics": 91,
+    "Drone & Aerial Robotics": 92,
     "Embodied AI Agent": 8,
     "Humanoid & Legged Robot": 26,
     "Industrial Robot": 11,
@@ -11,36 +11,24 @@
     "Service & Companion Robot": 57
   },
   "exploitation": {
-    "Unknown": 476,
+    "Unknown": 477,
     "active": 1,
     "none": 756,
     "poc": 184
   },
-  "generated_at": "2026-12-31T12:03:07Z",
+  "generated_at": "2027-01-01T12:03:13Z",
   "latest_changes": {
-    "added": 13,
+    "added": 1,
     "cves": {
       "added": [
-        "CVE-2026-162417",
-        "CVE-2026-162622",
-        "CVE-2026-162629",
-        "CVE-2026-162630",
-        "CVE-2026-162631",
-        "CVE-2026-162638",
-        "CVE-2026-162644",
-        "CVE-2026-162645",
-        "CVE-2026-162646",
-        "CVE-2026-162647",
-        "CVE-2026-162648",
-        "CVE-2026-162649",
-        "CVE-2026-162728"
+        "CVE-2026-163716"
       ],
       "domains_changed": [],
       "removed_not_physical_ai": [],
       "removed_rejected": [],
       "surfaces_changed": []
     },
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "domains_changed": 0,
     "removed_not_physical_ai": 0,
     "removed_rejected": 0,
@@ -48,11 +36,11 @@
   },
   "patch_available": {
     "No": 296,
-    "Yes": 1121
+    "Yes": 1122
   },
   "primary_domains": {
     "Autonomous Vehicle AI": 3,
-    "Drone & Aerial Robotics": 91,
+    "Drone & Aerial Robotics": 92,
     "Embodied AI Agent": 7,
     "Humanoid & Legged Robot": 21,
     "Industrial Robot": 11,
@@ -96,32 +84,32 @@
     "2026-09": 156,
     "2026-10": 52,
     "2026-11": 50,
-    "2026-12": 109
+    "2026-12": 110
   },
   "published_year": {
     "2024": 130,
     "2025": 166,
-    "2026": 1121
+    "2026": 1122
   },
   "safety_impact": {
     "CRITICAL": 7,
     "HIGH": 94,
     "LOW": 821,
-    "MEDIUM": 495
+    "MEDIUM": 496
   },
   "severity": {
     "CRITICAL": 159,
     "HIGH": 675,
     "LOW": 120,
-    "MEDIUM": 462,
+    "MEDIUM": 463,
     "UNKNOWN": 1
   },
   "surfaces": {
     "AI Model Layer": 55,
     "Perception Layer": 2,
     "Physical Layer": 17,
-    "Software & Cloud": 1411,
-    "Wireless Layer": 73
+    "Software & Cloud": 1412,
+    "Wireless Layer": 74
   },
-  "total": 1417
+  "total": 1418
 }

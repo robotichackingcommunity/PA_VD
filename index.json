@@ -1,5 +1,37 @@
 [
   {
+    "cve_id": "CVE-2026-163716",
+    "cvss_version": "3.1",
+    "cwe": "CWE-121",
+    "domains": [
+      "Drone & Aerial Robotics"
+    ],
+    "file_name": "CVE-2026-163716.pavd.json",
+    "last_modified": "2026-12-31",
+    "patch_available": true,
+    "primary_domain": "Drone & Aerial Robotics",
+    "products": [
+      "DroneBridge for ESP32"
+    ],
+    "published": "2026-12-31",
+    "safety_impact": "MEDIUM",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "surfaces": [
+      "Software & Cloud",
+      "Wireless Layer"
+    ],
+    "title": "CVE-2026-163716",
+    "vendors": [
+      "DroneBridge"
+    ],
+    "vuln_status": "Received",
+    "vulnerability_class": [
+      "CWE-121: Stack-based Buffer Overflow"
+    ],
+    "vulnerability_class_source": "cve"
+  },
+  {
     "cve_id": "CVE-2026-162728",
     "cvss_version": "3.1",
     "cwe": "CWE-248",
